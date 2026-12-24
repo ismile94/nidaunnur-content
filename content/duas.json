@@ -326,6 +326,63 @@
           "id": "kan_05",
           "text": "Allah'ım, bu gece hakkımda hayırlı olanı takdir et."
         }
+      ],
+      "eidFitr": [
+        {
+          "id": "eidf_01",
+          "text": "Allah'ım, Ramazan'da yaptığımız ibadetleri kabul et ve bu bayramı bizim için hayırlı kıl."
+        },
+        {
+          "id": "eidf_02",
+          "text": "Rabbim, bizi sevdiklerimizle huzur içinde nice bayramlara kavuştur."
+        },
+        {
+          "id": "eidf_03",
+          "text": "Allah'ım, bu bayramda yoksulları, yetimleri ve darda olanları rahmetinle sevindir."
+        }
+      ],
+      "eidAdha": [
+        {
+          "id": "eida_01",
+          "text": "Allah'ım, kurbanlarımızı ve ibadetlerimizi kabul et."
+        },
+        {
+          "id": "eida_02",
+          "text": "Rabbim, bana Hz. İbrahim'in teslimiyetinden ve Hz. İsmail'in sabrından nasip ver."
+        },
+        {
+          "id": "eida_03",
+          "text": "Allah'ım, hacıların haccını kabul et ve onları evlerine selametle ulaştır."
+        }
+      ],
+      "arafah": [
+        {
+          "id": "araf_01",
+          "text": "Allah'tan başka ilah yoktur. O tektir, ortağı yoktur. Mülk O'nundur, hamd O'na aittir ve O her şeye kadirdir.",
+          "source": "Tirmizî, Deavât 122"
+        },
+        {
+          "id": "araf_02",
+          "text": "Allah'ım, bu mübarek günde günahlarımı bağışla ve beni cehennemden koru."
+        },
+        {
+          "id": "araf_03",
+          "text": "Rabbim, bugün Arafat'ta edilen duaları kabul et, bizi de o duaların bereketine ortak eyle."
+        }
+      ],
+      "ashura": [
+        {
+          "id": "ashr_01",
+          "text": "Allah'ım, Hz. Musa'yı kurtardığın gibi bizi de sıkıntılarımızdan kurtar."
+        },
+        {
+          "id": "ashr_02",
+          "text": "Rabbim, tuttuğum orucu kabul et ve geçmiş günahlarımı bağışla."
+        },
+        {
+          "id": "ashr_03",
+          "text": "Allah'ım, zulüm görenlere yardım et ve bize sabır ver."
+        }
       ]
     }
   },
@@ -655,6 +712,63 @@
         {
           "id": "kan_05",
           "text": "O Allah, decree what is good for me on this night."
+        }
+      ],
+      "eidFitr": [
+        {
+          "id": "eidf_01",
+          "text": "O Allah, accept our worship during Ramadan and make this Eid a blessing for us."
+        },
+        {
+          "id": "eidf_02",
+          "text": "My Lord, let us reach many more Eids in peace with those we love."
+        },
+        {
+          "id": "eidf_03",
+          "text": "O Allah, bring joy this Eid to the poor, the orphans and those in hardship through Your mercy."
+        }
+      ],
+      "eidAdha": [
+        {
+          "id": "eida_01",
+          "text": "O Allah, accept our sacrifices and our worship."
+        },
+        {
+          "id": "eida_02",
+          "text": "My Lord, grant me a share of Ibrahim's surrender and Ismail's patience."
+        },
+        {
+          "id": "eida_03",
+          "text": "O Allah, accept the Hajj of the pilgrims and return them safely to their homes."
+        }
+      ],
+      "arafah": [
+        {
+          "id": "araf_01",
+          "text": "There is no god but Allah, alone, without partner. His is the dominion, His is the praise, and He has power over all things.",
+          "source": "Tirmidhi, Da'awat 122"
+        },
+        {
+          "id": "araf_02",
+          "text": "O Allah, forgive my sins on this blessed day and protect me from the Fire."
+        },
+        {
+          "id": "araf_03",
+          "text": "My Lord, accept the prayers made at Arafat today and let us share in their blessing."
+        }
+      ],
+      "ashura": [
+        {
+          "id": "ashr_01",
+          "text": "O Allah, deliver us from our hardships as You delivered Musa."
+        },
+        {
+          "id": "ashr_02",
+          "text": "My Lord, accept my fast and forgive my past sins."
+        },
+        {
+          "id": "ashr_03",
+          "text": "O Allah, help those who are oppressed and grant us patience."
         }
       ]
     }
@@ -986,6 +1100,63 @@
           "id": "kan_05",
           "text": "اللَّهُمَّ اقْدُرْ لِيَ الْخَيْرَ فِي هَذِهِ اللَّيْلَةِ."
         }
+      ],
+      "eidFitr": [
+        {
+          "id": "eidf_01",
+          "text": "اللَّهُمَّ تَقَبَّلْ عِبَادَتَنَا فِي رَمَضَانَ، وَاجْعَلْ هَذَا الْعِيدَ خَيْرًا لَنَا."
+        },
+        {
+          "id": "eidf_02",
+          "text": "رَبِّ بَلِّغْنَا أَعْيَادًا كَثِيرَةً مَعَ مَنْ نُحِبُّ فِي أَمْنٍ وَسَلَامٍ."
+        },
+        {
+          "id": "eidf_03",
+          "text": "اللَّهُمَّ أَدْخِلِ السُّرُورَ فِي هَذَا الْعِيدِ عَلَى الْفُقَرَاءِ وَالْيَتَامَى وَالْمَكْرُوبِينَ بِرَحْمَتِكَ."
+        }
+      ],
+      "eidAdha": [
+        {
+          "id": "eida_01",
+          "text": "اللَّهُمَّ تَقَبَّلْ أَضَاحِيَنَا وَعِبَادَتَنَا."
+        },
+        {
+          "id": "eida_02",
+          "text": "رَبِّ ارْزُقْنِي نَصِيبًا مِنْ تَسْلِيمِ إِبْرَاهِيمَ وَصَبْرِ إِسْمَاعِيلَ عَلَيْهِمَا السَّلَامُ."
+        },
+        {
+          "id": "eida_03",
+          "text": "اللَّهُمَّ تَقَبَّلْ مِنَ الْحُجَّاجِ حَجَّهُمْ، وَرُدَّهُمْ إِلَى أَهْلِهِمْ سَالِمِينَ."
+        }
+      ],
+      "arafah": [
+        {
+          "id": "araf_01",
+          "text": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ.",
+          "source": "الترمذي، الدعوات 122"
+        },
+        {
+          "id": "araf_02",
+          "text": "اللَّهُمَّ اغْفِرْ لِي ذُنُوبِي فِي هَذَا الْيَوْمِ الْمُبَارَكِ، وَقِنِي عَذَابَ النَّارِ."
+        },
+        {
+          "id": "araf_03",
+          "text": "رَبِّ تَقَبَّلْ دُعَاءَ الْوَاقِفِينَ بِعَرَفَةَ الْيَوْمَ، وَأَشْرِكْنَا فِي بَرَكَتِهِ."
+        }
+      ],
+      "ashura": [
+        {
+          "id": "ashr_01",
+          "text": "اللَّهُمَّ نَجِّنَا مِنْ كُرُوبِنَا كَمَا نَجَّيْتَ مُوسَى عَلَيْهِ السَّلَامُ."
+        },
+        {
+          "id": "ashr_02",
+          "text": "رَبِّ تَقَبَّلْ صِيَامِي وَاغْفِرْ لِي مَا مَضَى مِنْ ذُنُوبِي."
+        },
+        {
+          "id": "ashr_03",
+          "text": "اللَّهُمَّ انْصُرِ الْمَظْلُومِينَ وَارْزُقْنَا الصَّبْرَ."
+        }
       ]
     }
   },
@@ -1315,6 +1486,63 @@
         {
           "id": "kan_05",
           "text": "Ó Allah, decreta para mim o que for bom nesta noite."
+        }
+      ],
+      "eidFitr": [
+        {
+          "id": "eidf_01",
+          "text": "Ó Allah, aceita a nossa adoração no Ramadã e faz deste Eid um bem para nós."
+        },
+        {
+          "id": "eidf_02",
+          "text": "Meu Senhor, permite que cheguemos a muitos outros Eids em paz com quem amamos."
+        },
+        {
+          "id": "eidf_03",
+          "text": "Ó Allah, alegra neste Eid, com a Tua misericórdia, os pobres, os órfãos e os que passam dificuldades."
+        }
+      ],
+      "eidAdha": [
+        {
+          "id": "eida_01",
+          "text": "Ó Allah, aceita os nossos sacrifícios e a nossa adoração."
+        },
+        {
+          "id": "eida_02",
+          "text": "Meu Senhor, concede-me parte da entrega de Ibrahim e da paciência de Ismail."
+        },
+        {
+          "id": "eida_03",
+          "text": "Ó Allah, aceita o Hajj dos peregrinos e fá-los regressar em segurança às suas casas."
+        }
+      ],
+      "arafah": [
+        {
+          "id": "araf_01",
+          "text": "Não há divindade além de Allah, Único, sem parceiro. D'Ele é o domínio, d'Ele é o louvor, e Ele tem poder sobre todas as coisas.",
+          "source": "Tirmidhi, Da'awat 122"
+        },
+        {
+          "id": "araf_02",
+          "text": "Ó Allah, perdoa os meus pecados neste dia abençoado e protege-me do Fogo."
+        },
+        {
+          "id": "araf_03",
+          "text": "Meu Senhor, aceita as súplicas feitas hoje em Arafat e faz-nos participar da sua bênção."
+        }
+      ],
+      "ashura": [
+        {
+          "id": "ashr_01",
+          "text": "Ó Allah, livra-nos das nossas dificuldades como livraste Musa."
+        },
+        {
+          "id": "ashr_02",
+          "text": "Meu Senhor, aceita o meu jejum e perdoa os meus pecados passados."
+        },
+        {
+          "id": "ashr_03",
+          "text": "Ó Allah, ajuda os oprimidos e concede-nos paciência."
         }
       ]
     }
@@ -1646,6 +1874,63 @@
           "id": "kan_05",
           "text": "Oh Allah, decreta para mí lo que sea bueno en esta noche."
         }
+      ],
+      "eidFitr": [
+        {
+          "id": "eidf_01",
+          "text": "Oh Allah, acepta nuestra adoración en Ramadán y haz de este Eid un bien para nosotros."
+        },
+        {
+          "id": "eidf_02",
+          "text": "Señor mío, permítenos llegar a muchos Eids más en paz con quienes amamos."
+        },
+        {
+          "id": "eidf_03",
+          "text": "Oh Allah, alegra en este Eid, con Tu misericordia, a los pobres, a los huérfanos y a quienes pasan dificultades."
+        }
+      ],
+      "eidAdha": [
+        {
+          "id": "eida_01",
+          "text": "Oh Allah, acepta nuestros sacrificios y nuestra adoración."
+        },
+        {
+          "id": "eida_02",
+          "text": "Señor mío, concédeme parte de la entrega de Ibrahim y de la paciencia de Ismail."
+        },
+        {
+          "id": "eida_03",
+          "text": "Oh Allah, acepta el Hajj de los peregrinos y devuélvelos a salvo a sus hogares."
+        }
+      ],
+      "arafah": [
+        {
+          "id": "araf_01",
+          "text": "No hay más dios que Allah, Único, sin asociado. Suyo es el dominio, Suya es la alabanza y Él tiene poder sobre todas las cosas.",
+          "source": "Tirmidhi, Da'awat 122"
+        },
+        {
+          "id": "araf_02",
+          "text": "Oh Allah, perdona mis pecados en este día bendito y protégeme del Fuego."
+        },
+        {
+          "id": "araf_03",
+          "text": "Señor mío, acepta las súplicas hechas hoy en Arafat y haznos partícipes de su bendición."
+        }
+      ],
+      "ashura": [
+        {
+          "id": "ashr_01",
+          "text": "Oh Allah, líbranos de nuestras dificultades como libraste a Musa."
+        },
+        {
+          "id": "ashr_02",
+          "text": "Señor mío, acepta mi ayuno y perdona mis pecados pasados."
+        },
+        {
+          "id": "ashr_03",
+          "text": "Oh Allah, ayuda a los oprimidos y concédenos paciencia."
+        }
       ]
     }
   },
@@ -1975,6 +2260,63 @@
         {
           "id": "kan_05",
           "text": "O Allah, bestimme für mich in dieser Nacht das Gute."
+        }
+      ],
+      "eidFitr": [
+        {
+          "id": "eidf_01",
+          "text": "O Allah, nimm unseren Gottesdienst im Ramadan an und mache dieses Fest für uns zum Segen."
+        },
+        {
+          "id": "eidf_02",
+          "text": "Mein Herr, lass uns noch viele Feste in Frieden mit unseren Lieben erleben."
+        },
+        {
+          "id": "eidf_03",
+          "text": "O Allah, schenke an diesem Fest den Armen, den Waisen und den Notleidenden durch Deine Barmherzigkeit Freude."
+        }
+      ],
+      "eidAdha": [
+        {
+          "id": "eida_01",
+          "text": "O Allah, nimm unsere Opfer und unseren Gottesdienst an."
+        },
+        {
+          "id": "eida_02",
+          "text": "Mein Herr, gib mir etwas von Ibrahims Hingabe und Ismails Geduld."
+        },
+        {
+          "id": "eida_03",
+          "text": "O Allah, nimm die Hadsch der Pilger an und bringe sie wohlbehalten nach Hause."
+        }
+      ],
+      "arafah": [
+        {
+          "id": "araf_01",
+          "text": "Es gibt keinen Gott außer Allah, Er allein, ohne Teilhaber. Ihm gehört die Herrschaft, Ihm gebührt das Lob, und Er hat Macht über alle Dinge.",
+          "source": "Tirmidhi, Da'awat 122"
+        },
+        {
+          "id": "araf_02",
+          "text": "O Allah, vergib mir an diesem gesegneten Tag meine Sünden und bewahre mich vor dem Feuer."
+        },
+        {
+          "id": "araf_03",
+          "text": "Mein Herr, nimm die Bittgebete an, die heute in Arafat gesprochen werden, und lass uns an ihrem Segen teilhaben."
+        }
+      ],
+      "ashura": [
+        {
+          "id": "ashr_01",
+          "text": "O Allah, errette uns aus unserer Not, wie Du Musa errettet hast."
+        },
+        {
+          "id": "ashr_02",
+          "text": "Mein Herr, nimm mein Fasten an und vergib mir meine vergangenen Sünden."
+        },
+        {
+          "id": "ashr_03",
+          "text": "O Allah, hilf den Unterdrückten und schenke uns Geduld."
         }
       ]
     }
@@ -2306,6 +2648,63 @@
           "id": "kan_05",
           "text": "O Allah, bestem voor mij het goede in deze nacht."
         }
+      ],
+      "eidFitr": [
+        {
+          "id": "eidf_01",
+          "text": "O Allah, aanvaard onze aanbidding in de Ramadan en maak dit feest tot iets goeds voor ons."
+        },
+        {
+          "id": "eidf_02",
+          "text": "Mijn Heer, laat ons nog vele feesten in vrede meemaken met wie wij liefhebben."
+        },
+        {
+          "id": "eidf_03",
+          "text": "O Allah, verblijd op dit feest met Uw barmhartigheid de armen, de wezen en wie het moeilijk heeft."
+        }
+      ],
+      "eidAdha": [
+        {
+          "id": "eida_01",
+          "text": "O Allah, aanvaard onze offers en onze aanbidding."
+        },
+        {
+          "id": "eida_02",
+          "text": "Mijn Heer, schenk mij iets van de overgave van Ibrahim en het geduld van Ismail."
+        },
+        {
+          "id": "eida_03",
+          "text": "O Allah, aanvaard de hadj van de pelgrims en breng hen veilig thuis."
+        }
+      ],
+      "arafah": [
+        {
+          "id": "araf_01",
+          "text": "Er is geen god dan Allah, Hij alleen, zonder deelgenoot. Aan Hem behoort de heerschappij, aan Hem komt de lof toe en Hij heeft macht over alle dingen.",
+          "source": "Tirmidhi, Da'awat 122"
+        },
+        {
+          "id": "araf_02",
+          "text": "O Allah, vergeef mijn zonden op deze gezegende dag en bescherm mij tegen het Vuur."
+        },
+        {
+          "id": "araf_03",
+          "text": "Mijn Heer, aanvaard de smeekbeden die vandaag in Arafat worden gedaan en laat ons delen in hun zegen."
+        }
+      ],
+      "ashura": [
+        {
+          "id": "ashr_01",
+          "text": "O Allah, red ons uit onze moeilijkheden zoals U Musa hebt gered."
+        },
+        {
+          "id": "ashr_02",
+          "text": "Mijn Heer, aanvaard mijn vasten en vergeef mijn vroegere zonden."
+        },
+        {
+          "id": "ashr_03",
+          "text": "O Allah, help de onderdrukten en schenk ons geduld."
+        }
       ]
     }
   },
@@ -2635,6 +3034,63 @@
         {
           "id": "kan_05",
           "text": "Ya Xwedê, îşev ji bo min tiştê ku xêr e taqdîr bike."
+        }
+      ],
+      "eidFitr": [
+        {
+          "id": "eidf_01",
+          "text": "Ya Xwedê, îbadetên me yên Remezanê qebûl bike û vê cejnê ji bo me bike xêr."
+        },
+        {
+          "id": "eidf_02",
+          "text": "Xwedayê min, me bi hezkiriyên me re di aştiyê de bigihîne gelek cejnên din."
+        },
+        {
+          "id": "eidf_03",
+          "text": "Ya Xwedê, di vê cejnê de bi rehma xwe dilê xizan, sêwî û kesên di tengasiyê de şa bike."
+        }
+      ],
+      "eidAdha": [
+        {
+          "id": "eida_01",
+          "text": "Ya Xwedê, qurbanên me û îbadetên me qebûl bike."
+        },
+        {
+          "id": "eida_02",
+          "text": "Xwedayê min, ji teslîmiyeta Hz. Îbrahîm û ji sebra Hz. Îsmaîl parekê bide min."
+        },
+        {
+          "id": "eida_03",
+          "text": "Ya Xwedê, heca heciyan qebûl bike û wan bi silametî bigihîne malên wan."
+        }
+      ],
+      "arafah": [
+        {
+          "id": "araf_01",
+          "text": "Ji Allah pê ve tu îlah tune ye. Ew yek e, şirîkê Wî tune ye. Mulk ê Wî ye, hemd ji Wî re ye û Ew li ser her tiştî xwedî hêz e.",
+          "source": "Tirmizî, Deawat 122"
+        },
+        {
+          "id": "araf_02",
+          "text": "Ya Xwedê, di vê roja pîroz de gunehên min bibexşîne û min ji agirê dojehê biparêze."
+        },
+        {
+          "id": "araf_03",
+          "text": "Xwedayê min, duayên ku îro li Erefatê tên kirin qebûl bike û me jî bike hevparê bereketa wan."
+        }
+      ],
+      "ashura": [
+        {
+          "id": "ashr_01",
+          "text": "Ya Xwedê, çawa ku Te Hz. Mûsa rizgar kir, me jî ji tengasiyên me rizgar bike."
+        },
+        {
+          "id": "ashr_02",
+          "text": "Xwedayê min, rojiya min qebûl bike û gunehên min ên berê bibexşîne."
+        },
+        {
+          "id": "ashr_03",
+          "text": "Ya Xwedê, alîkariya kesên ku zilmê dibînin bike û sebrê bide me."
         }
       ]
     }
@@ -2966,6 +3422,63 @@
           "id": "kan_05",
           "text": "خوایە، ئەمشەو خێرم بۆ بنووسە."
         }
+      ],
+      "eidFitr": [
+        {
+          "id": "eidf_01",
+          "text": "خوایە، پەرستشەکانمان لە ڕەمەزاندا قبوڵ بکە و ئەم جەژنە بکە بە خێر بۆمان."
+        },
+        {
+          "id": "eidf_02",
+          "text": "پەروەردگارم، بە ئاشتی لەگەڵ خۆشەویستانماندا بمانگەیەنە بە چەندین جەژنی تر."
+        },
+        {
+          "id": "eidf_03",
+          "text": "خوایە، لەم جەژنەدا بە ڕەحمەتی خۆت دڵی هەژاران و هەتیوان و لێقەوماوان خۆش بکە."
+        }
+      ],
+      "eidAdha": [
+        {
+          "id": "eida_01",
+          "text": "خوایە، قوربانییەکانمان و پەرستشەکانمان قبوڵ بکە."
+        },
+        {
+          "id": "eida_02",
+          "text": "پەروەردگارم، بەشێکم پێ ببەخشە لە ملکەچیی حەزرەتی ئیبراهیم و ئارامگریی حەزرەتی ئیسماعیل."
+        },
+        {
+          "id": "eida_03",
+          "text": "خوایە، حەجی حاجییان قبوڵ بکە و بە سەلامەتی بیانگەیەنەوە ماڵەکانیان."
+        }
+      ],
+      "arafah": [
+        {
+          "id": "araf_01",
+          "text": "هیچ خوایەک نییە جگە لە اللە، تاکە و هاوبەشی نییە. موڵک هی ئەوە و ستایش بۆ ئەوە و بەسەر هەموو شتێکدا بەتوانایە.",
+          "source": "Tirmizî, Deavât 122"
+        },
+        {
+          "id": "araf_02",
+          "text": "خوایە، لەم ڕۆژە پیرۆزەدا لە گوناهەکانم خۆش ببە و لە ئاگر بمپارێزە."
+        },
+        {
+          "id": "araf_03",
+          "text": "پەروەردگارم، ئەو نزایانەی ئەمڕۆ لە عەڕەفات دەکرێن قبوڵ بکە و ئێمەش بەشدار بکە لە بەرەکەتەکەیاندا."
+        }
+      ],
+      "ashura": [
+        {
+          "id": "ashr_01",
+          "text": "خوایە، وەک چۆن حەزرەتی مووسات ڕزگار کرد، ئێمەش لە تەنگانەکانمان ڕزگار بکە."
+        },
+        {
+          "id": "ashr_02",
+          "text": "پەروەردگارم، ڕۆژووەکەم قبوڵ بکە و لە گوناهەکانی ڕابردووم خۆش ببە."
+        },
+        {
+          "id": "ashr_03",
+          "text": "خوایە، یارمەتیی ستەملێکراوان بدە و ئارامگریمان پێ ببەخشە."
+        }
       ]
     }
   },
@@ -3295,6 +3808,63 @@
         {
           "id": "kan_05",
           "text": "Ô Allah, décrète pour moi ce qui est bon en cette nuit."
+        }
+      ],
+      "eidFitr": [
+        {
+          "id": "eidf_01",
+          "text": "Ô Allah, accepte notre adoration pendant le Ramadan et fais de cet Aïd un bien pour nous."
+        },
+        {
+          "id": "eidf_02",
+          "text": "Mon Seigneur, permets-nous de vivre encore de nombreux Aïds en paix avec ceux que nous aimons."
+        },
+        {
+          "id": "eidf_03",
+          "text": "Ô Allah, réjouis en cet Aïd, par Ta miséricorde, les pauvres, les orphelins et ceux qui sont dans la difficulté."
+        }
+      ],
+      "eidAdha": [
+        {
+          "id": "eida_01",
+          "text": "Ô Allah, accepte nos sacrifices et notre adoration."
+        },
+        {
+          "id": "eida_02",
+          "text": "Mon Seigneur, accorde-moi une part de la soumission d'Ibrahim et de la patience d'Ismaïl."
+        },
+        {
+          "id": "eida_03",
+          "text": "Ô Allah, accepte le Hajj des pèlerins et ramène-les chez eux sains et saufs."
+        }
+      ],
+      "arafah": [
+        {
+          "id": "araf_01",
+          "text": "Il n'y a de dieu qu'Allah, Seul, sans associé. À Lui la royauté, à Lui la louange, et Il est capable de toute chose.",
+          "source": "Tirmidhi, Da'awat 122"
+        },
+        {
+          "id": "araf_02",
+          "text": "Ô Allah, pardonne mes péchés en ce jour béni et protège-moi du Feu."
+        },
+        {
+          "id": "araf_03",
+          "text": "Mon Seigneur, accepte les invocations faites aujourd'hui à Arafat et fais-nous partager leur bénédiction."
+        }
+      ],
+      "ashura": [
+        {
+          "id": "ashr_01",
+          "text": "Ô Allah, délivre-nous de nos épreuves comme Tu as délivré Moussa."
+        },
+        {
+          "id": "ashr_02",
+          "text": "Mon Seigneur, accepte mon jeûne et pardonne mes péchés passés."
+        },
+        {
+          "id": "ashr_03",
+          "text": "Ô Allah, viens en aide aux opprimés et accorde-nous la patience."
         }
       ]
     }
@@ -3626,6 +4196,63 @@
           "id": "kan_05",
           "text": "О Аллах, предопредели мне благо в эту ночь."
         }
+      ],
+      "eidFitr": [
+        {
+          "id": "eidf_01",
+          "text": "О Аллах, прими наше поклонение в Рамадан и сделай этот праздник благом для нас."
+        },
+        {
+          "id": "eidf_02",
+          "text": "Господь мой, дай нам встретить ещё много праздников в мире с теми, кого мы любим."
+        },
+        {
+          "id": "eidf_03",
+          "text": "О Аллах, обрадуй в этот праздник по милости Своей бедных, сирот и всех, кому трудно."
+        }
+      ],
+      "eidAdha": [
+        {
+          "id": "eida_01",
+          "text": "О Аллах, прими наши жертвоприношения и наше поклонение."
+        },
+        {
+          "id": "eida_02",
+          "text": "Господь мой, даруй мне частицу покорности Ибрахима и терпения Исмаила."
+        },
+        {
+          "id": "eida_03",
+          "text": "О Аллах, прими хадж паломников и верни их домой в благополучии."
+        }
+      ],
+      "arafah": [
+        {
+          "id": "araf_01",
+          "text": "Нет божества, кроме одного Аллаха, у Которого нет сотоварища. Ему принадлежит власть, Ему хвала, и Он над всякой вещью властен.",
+          "source": "Тирмизи, Даават 122"
+        },
+        {
+          "id": "araf_02",
+          "text": "О Аллах, прости мои грехи в этот благословенный день и защити меня от Огня."
+        },
+        {
+          "id": "araf_03",
+          "text": "Господь мой, прими мольбы, вознесённые сегодня на Арафате, и надели нас их благодатью."
+        }
+      ],
+      "ashura": [
+        {
+          "id": "ashr_01",
+          "text": "О Аллах, избавь нас от наших невзгод, как Ты спас Мусу."
+        },
+        {
+          "id": "ashr_02",
+          "text": "Господь мой, прими мой пост и прости мои прошлые грехи."
+        },
+        {
+          "id": "ashr_03",
+          "text": "О Аллах, помоги угнетённым и даруй нам терпение."
+        }
       ]
     }
   },
@@ -3955,6 +4582,63 @@
         {
           "id": "kan_05",
           "text": "Ya Allah, takdirkanlah kebaikan bagiku di malam ini."
+        }
+      ],
+      "eidFitr": [
+        {
+          "id": "eidf_01",
+          "text": "Ya Allah, terimalah ibadah kami di bulan Ramadan dan jadikanlah Idulfitri ini kebaikan bagi kami."
+        },
+        {
+          "id": "eidf_02",
+          "text": "Ya Rabb, pertemukanlah kami dengan banyak hari raya lagi dalam damai bersama orang-orang yang kami cintai."
+        },
+        {
+          "id": "eidf_03",
+          "text": "Ya Allah, dengan rahmat-Mu bahagiakanlah kaum fakir, anak yatim, dan mereka yang kesulitan di hari raya ini."
+        }
+      ],
+      "eidAdha": [
+        {
+          "id": "eida_01",
+          "text": "Ya Allah, terimalah kurban dan ibadah kami."
+        },
+        {
+          "id": "eida_02",
+          "text": "Ya Rabb, karuniakanlah kepadaku kepasrahan Nabi Ibrahim dan kesabaran Nabi Ismail."
+        },
+        {
+          "id": "eida_03",
+          "text": "Ya Allah, terimalah haji para jemaah dan kembalikanlah mereka ke rumah dengan selamat."
+        }
+      ],
+      "arafah": [
+        {
+          "id": "araf_01",
+          "text": "Tiada tuhan selain Allah Yang Maha Esa, tiada sekutu bagi-Nya. Milik-Nya kerajaan, bagi-Nya segala puji, dan Dia Mahakuasa atas segala sesuatu.",
+          "source": "Tirmidzi, Da'awat 122"
+        },
+        {
+          "id": "araf_02",
+          "text": "Ya Allah, ampunilah dosa-dosaku di hari yang mulia ini dan lindungilah aku dari api neraka."
+        },
+        {
+          "id": "araf_03",
+          "text": "Ya Rabb, terimalah doa-doa yang dipanjatkan di Arafah hari ini dan ikutkanlah kami dalam keberkahannya."
+        }
+      ],
+      "ashura": [
+        {
+          "id": "ashr_01",
+          "text": "Ya Allah, selamatkanlah kami dari kesulitan sebagaimana Engkau menyelamatkan Nabi Musa."
+        },
+        {
+          "id": "ashr_02",
+          "text": "Ya Rabb, terimalah puasaku dan ampunilah dosa-dosaku yang telah lalu."
+        },
+        {
+          "id": "ashr_03",
+          "text": "Ya Allah, tolonglah orang-orang yang terzalimi dan karuniakanlah kami kesabaran."
         }
       ]
     }
@@ -4286,6 +4970,63 @@
           "id": "kan_०५",
           "text": "ऐ अल्लाह, इस रात मेरे लिए भलाई का फ़ैसला कर।"
         }
+      ],
+      "eidFitr": [
+        {
+          "id": "eidf_01",
+          "text": "ऐ अल्लाह, रमज़ान में की गई हमारी इबादत क़बूल कर और इस ईद को हमारे लिए भलाई बना।"
+        },
+        {
+          "id": "eidf_02",
+          "text": "मेरे रब, हमें अपने प्यारों के साथ सुकून में और भी बहुत सी ईदें नसीब कर।"
+        },
+        {
+          "id": "eidf_03",
+          "text": "ऐ अल्लाह, इस ईद पर अपनी रहमत से ग़रीबों, यतीमों और परेशानहाल लोगों को ख़ुशी दे।"
+        }
+      ],
+      "eidAdha": [
+        {
+          "id": "eida_01",
+          "text": "ऐ अल्लाह, हमारी क़ुर्बानियाँ और हमारी इबादत क़बूल कर।"
+        },
+        {
+          "id": "eida_02",
+          "text": "मेरे रब, मुझे हज़रत इब्राहीम की फ़रमाँबरदारी और हज़रत इस्माईल के सब्र में से हिस्सा दे।"
+        },
+        {
+          "id": "eida_03",
+          "text": "ऐ अल्लाह, हाजियों का हज क़बूल कर और उन्हें सलामती से घर पहुँचा।"
+        }
+      ],
+      "arafah": [
+        {
+          "id": "araf_01",
+          "text": "अल्लाह के सिवा कोई माबूद नहीं। वह अकेला है, उसका कोई साझी नहीं। बादशाही उसी की है, तारीफ़ उसी के लिए है और वह हर चीज़ पर क़ादिर है।",
+          "source": "तिर्मिज़ी, दअवात १२२"
+        },
+        {
+          "id": "araf_02",
+          "text": "ऐ अल्लाह, इस मुबारक दिन मेरे गुनाह माफ़ कर और मुझे जहन्नम की आग से बचा।"
+        },
+        {
+          "id": "araf_03",
+          "text": "मेरे रब, आज अराफात में की गई दुआएँ क़बूल कर और हमें भी उनकी बरकत में शामिल कर।"
+        }
+      ],
+      "ashura": [
+        {
+          "id": "ashr_01",
+          "text": "ऐ अल्लाह, जैसे तूने हज़रत मूसा को बचाया, वैसे ही हमें हमारी मुश्किलों से निकाल।"
+        },
+        {
+          "id": "ashr_02",
+          "text": "मेरे रब, मेरा रोज़ा क़बूल कर और मेरे पिछले गुनाह माफ़ कर।"
+        },
+        {
+          "id": "ashr_03",
+          "text": "ऐ अल्लाह, मज़लूमों की मदद कर और हमें सब्र दे।"
+        }
       ]
     }
   },
@@ -4615,6 +5356,63 @@
         {
           "id": "kan_05",
           "text": "Ya Allah, Ka ba ni kyakkyawar ƙaddara a wannan dare."
+        }
+      ],
+      "eidFitr": [
+        {
+          "id": "eidf_01",
+          "text": "Ya Allah, Ka karɓi ibadarmu ta Ramadan, Ka sanya wannan Sallah ta zama alheri a gare mu."
+        },
+        {
+          "id": "eidf_02",
+          "text": "Ya Ubangiji, Ka kai mu Sallah masu yawa cikin zaman lafiya tare da masoyanmu."
+        },
+        {
+          "id": "eidf_03",
+          "text": "Ya Allah, Ka faranta wa talakawa, marayu da masu wahala rai a wannan Sallah da rahamarKa."
+        }
+      ],
+      "eidAdha": [
+        {
+          "id": "eida_01",
+          "text": "Ya Allah, Ka karɓi layyarmu da ibadarmu."
+        },
+        {
+          "id": "eida_02",
+          "text": "Ya Ubangiji, Ka ba ni rabo daga miƙa wuyan Annabi Ibrahim da haƙurin Annabi Isma'il."
+        },
+        {
+          "id": "eida_03",
+          "text": "Ya Allah, Ka karɓi hajjin mahajjata, Ka mayar da su gidajensu lafiya."
+        }
+      ],
+      "arafah": [
+        {
+          "id": "araf_01",
+          "text": "Babu abin bautawa da gaskiya sai Allah, Shi kaɗai, ba Shi da abokin tarayya. Mulki naSa ne, yabo naSa ne, kuma Shi mai iko ne a kan komai.",
+          "source": "Tirmidhi, Addu'o'i 122"
+        },
+        {
+          "id": "araf_02",
+          "text": "Ya Allah, Ka gafarta mini zunubaina a wannan rana mai albarka, Ka kare ni daga Wuta."
+        },
+        {
+          "id": "araf_03",
+          "text": "Ya Ubangiji, Ka karɓi addu'o'in da ake yi yau a Arfa, Ka sa mu cikin albarkarsu."
+        }
+      ],
+      "ashura": [
+        {
+          "id": "ashr_01",
+          "text": "Ya Allah, Ka cece mu daga wahalhalunmu kamar yadda Ka ceci Annabi Musa."
+        },
+        {
+          "id": "ashr_02",
+          "text": "Ya Ubangiji, Ka karɓi azumina, Ka gafarta mini zunubaina da suka gabata."
+        },
+        {
+          "id": "ashr_03",
+          "text": "Ya Allah, Ka taimaki waɗanda ake zalunta, Ka ba mu haƙuri."
         }
       ]
     }

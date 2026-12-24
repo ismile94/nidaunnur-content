@@ -358,6 +358,74 @@
           "text": "Mübarek gecelerde ibadet etmek, diğer gecelerde ibadet etmekten daha faziletlidir.",
           "source": "Tirmizî, Deavât 79"
         }
+      ],
+      "eidFitr": [
+        {
+          "id": "eidf_001",
+          "text": "Oruçlunun sevineceği iki an vardır: orucunu açtığı an ve Rabbine kavuştuğu an.",
+          "source": "Buhârî, Savm 9; Müslim, Sıyâm 163"
+        },
+        {
+          "id": "eidf_002",
+          "text": "Allah Resûlü (s.a.v.), Ramazan Bayramı günü birkaç hurma yemeden namaza çıkmazdı.",
+          "source": "Buhârî, Îdeyn 4"
+        },
+        {
+          "id": "eidf_003",
+          "text": "Kim Ramazan orucunu tutar, ardından Şevval ayından altı gün daha eklerse bütün yıl oruç tutmuş gibi olur.",
+          "source": "Müslim, Sıyâm 204"
+        }
+      ],
+      "eidAdha": [
+        {
+          "id": "eida_001",
+          "text": "Bugün ilk yapacağımız iş namaz kılmak, sonra dönüp kurban kesmektir.",
+          "source": "Buhârî, Edâhî 1; Müslim, Edâhî 7"
+        },
+        {
+          "id": "eida_002",
+          "text": "Teşrik günleri yeme, içme ve Allah'ı anma günleridir.",
+          "source": "Müslim, Sıyâm 144"
+        },
+        {
+          "id": "eida_003",
+          "text": "Her topluluğun bir bayramı vardır; bu da bizim bayramımızdır.",
+          "source": "Buhârî, Îdeyn 3; Müslim, Îdeyn 16"
+        }
+      ],
+      "arafah": [
+        {
+          "id": "araf_001",
+          "text": "Arefe günü tutulan orucun, geçen yılın ve gelecek yılın günahlarına kefaret olmasını Allah'tan umarım.",
+          "source": "Müslim, Sıyâm 196"
+        },
+        {
+          "id": "araf_002",
+          "text": "Allah'ın, kullarını cehennemden en çok azat ettiği gün Arefe günüdür.",
+          "source": "Müslim, Hac 436"
+        },
+        {
+          "id": "araf_003",
+          "text": "Duaların en hayırlısı, Arefe günü yapılan duadır.",
+          "source": "Tirmizî, Deavât 122"
+        }
+      ],
+      "ashura": [
+        {
+          "id": "ashr_001",
+          "text": "Aşure günü tutulan orucun, geçen yılın günahlarına kefaret olmasını Allah'tan umarım.",
+          "source": "Müslim, Sıyâm 196"
+        },
+        {
+          "id": "ashr_002",
+          "text": "Ramazan'dan sonra en faziletli oruç, Allah'ın ayı Muharrem'de tutulan oruçtur.",
+          "source": "Müslim, Sıyâm 202"
+        },
+        {
+          "id": "ashr_003",
+          "text": "Allah Resûlü (s.a.v.), Aşure günü için \"Ben Musa'ya sizden daha yakınım\" buyurdu; o gün oruç tuttu ve tutulmasını emretti.",
+          "source": "Buhârî, Savm 69; Müslim, Sıyâm 127"
+        }
       ]
     }
   },
@@ -719,6 +787,74 @@
           "id": "kan_005",
           "text": "Worship on blessed nights is more virtuous than worship on other nights.",
           "source": "Tirmidhi, Da'awat 79"
+        }
+      ],
+      "eidFitr": [
+        {
+          "id": "eidf_001",
+          "text": "The fasting person has two moments of joy: when they break their fast and when they meet their Lord.",
+          "source": "Bukhari, Sawm 9; Muslim, Siyam 163"
+        },
+        {
+          "id": "eidf_002",
+          "text": "On the day of Eid al-Fitr, the Messenger of Allah (peace be upon him) would not go out to pray until he had eaten some dates.",
+          "source": "Bukhari, Eidayn 4"
+        },
+        {
+          "id": "eidf_003",
+          "text": "Whoever fasts Ramadan and then follows it with six days of Shawwal, it is as if they fasted the whole year.",
+          "source": "Muslim, Siyam 204"
+        }
+      ],
+      "eidAdha": [
+        {
+          "id": "eida_001",
+          "text": "The first thing we do on this day of ours is to pray, then we return and offer the sacrifice.",
+          "source": "Bukhari, Adahi 1; Muslim, Adahi 7"
+        },
+        {
+          "id": "eida_002",
+          "text": "The days of Tashriq are days of eating, drinking and remembering Allah.",
+          "source": "Muslim, Siyam 144"
+        },
+        {
+          "id": "eida_003",
+          "text": "Every people has its festival, and this is our festival.",
+          "source": "Bukhari, Eidayn 3; Muslim, Eidayn 16"
+        }
+      ],
+      "arafah": [
+        {
+          "id": "araf_001",
+          "text": "I hope from Allah that fasting on the Day of Arafah atones for the sins of the past year and the coming year.",
+          "source": "Muslim, Siyam 196"
+        },
+        {
+          "id": "araf_002",
+          "text": "There is no day on which Allah frees more servants from the Fire than the Day of Arafah.",
+          "source": "Muslim, Hajj 436"
+        },
+        {
+          "id": "araf_003",
+          "text": "The best supplication is the supplication made on the Day of Arafah.",
+          "source": "Tirmidhi, Da'awat 122"
+        }
+      ],
+      "ashura": [
+        {
+          "id": "ashr_001",
+          "text": "I hope from Allah that fasting on the Day of Ashura atones for the sins of the past year.",
+          "source": "Muslim, Siyam 196"
+        },
+        {
+          "id": "ashr_002",
+          "text": "The best fast after Ramadan is in Allah's month, Muharram.",
+          "source": "Muslim, Siyam 202"
+        },
+        {
+          "id": "ashr_003",
+          "text": "On the Day of Ashura the Messenger of Allah (peace be upon him) said, \"I am closer to Musa than you are.\" He fasted that day and told others to fast.",
+          "source": "Bukhari, Sawm 69; Muslim, Siyam 127"
         }
       ]
     }
@@ -1082,6 +1218,74 @@
           "text": "العبادة في الليالي المباركة أفضل من العبادة في الليالي الأخرى",
           "source": "الترمذي، الدعوات 79"
         }
+      ],
+      "eidFitr": [
+        {
+          "id": "eidf_001",
+          "text": "للصائم فرحتان يفرحهما: إذا أفطر فرح، وإذا لقي ربه فرح بصومه.",
+          "source": "البخاري، الصوم 9؛ مسلم، الصيام 163"
+        },
+        {
+          "id": "eidf_002",
+          "text": "كان رسول الله ﷺ لا يغدو يوم الفطر حتى يأكل تمرات.",
+          "source": "البخاري، العيدين 4"
+        },
+        {
+          "id": "eidf_003",
+          "text": "من صام رمضان ثم أتبعه ستا من شوال كان كصيام الدهر.",
+          "source": "مسلم، الصيام 204"
+        }
+      ],
+      "eidAdha": [
+        {
+          "id": "eida_001",
+          "text": "إن أول ما نبدأ به في يومنا هذا أن نصلي، ثم نرجع فننحر.",
+          "source": "البخاري، الأضاحي 1؛ مسلم، الأضاحي 7"
+        },
+        {
+          "id": "eida_002",
+          "text": "أيام التشريق أيام أكل وشرب وذكر لله.",
+          "source": "مسلم، الصيام 144"
+        },
+        {
+          "id": "eida_003",
+          "text": "إن لكل قوم عيدا، وهذا عيدنا.",
+          "source": "البخاري، العيدين 3؛ مسلم، العيدين 16"
+        }
+      ],
+      "arafah": [
+        {
+          "id": "araf_001",
+          "text": "صيام يوم عرفة أحتسب على الله أن يكفر السنة التي قبله والسنة التي بعده.",
+          "source": "مسلم، الصيام 196"
+        },
+        {
+          "id": "araf_002",
+          "text": "ما من يوم أكثر من أن يعتق الله فيه عبدا من النار من يوم عرفة.",
+          "source": "مسلم، الحج 436"
+        },
+        {
+          "id": "araf_003",
+          "text": "خير الدعاء دعاء يوم عرفة.",
+          "source": "الترمذي، الدعوات 122"
+        }
+      ],
+      "ashura": [
+        {
+          "id": "ashr_001",
+          "text": "صيام يوم عاشوراء أحتسب على الله أن يكفر السنة التي قبله.",
+          "source": "مسلم، الصيام 196"
+        },
+        {
+          "id": "ashr_002",
+          "text": "أفضل الصيام بعد رمضان شهر الله المحرم.",
+          "source": "مسلم، الصيام 202"
+        },
+        {
+          "id": "ashr_003",
+          "text": "قال رسول الله ﷺ في يوم عاشوراء: «فأنا أحق بموسى منكم»، فصامه وأمر بصيامه.",
+          "source": "البخاري، الصوم 69؛ مسلم، الصيام 127"
+        }
       ]
     }
   },
@@ -1443,6 +1647,74 @@
           "id": "kan_005",
           "text": "Adorar nas noites abençoadas é mais meritório do que adorar em outras noites.",
           "source": "Tirmidhi, Da'awat 79"
+        }
+      ],
+      "eidFitr": [
+        {
+          "id": "eidf_001",
+          "text": "Quem jejua tem dois momentos de alegria: quando quebra o jejum e quando encontra o seu Senhor.",
+          "source": "Bukhari, Sawm 9; Muslim, Siyam 163"
+        },
+        {
+          "id": "eidf_002",
+          "text": "No dia de Eid al-Fitr, o Mensageiro de Allah (que a paz esteja com ele) não saía para a oração sem antes comer algumas tâmaras.",
+          "source": "Bukhari, Eidayn 4"
+        },
+        {
+          "id": "eidf_003",
+          "text": "Quem jejua o Ramadã e depois acrescenta seis dias de Shawwal é como se tivesse jejuado o ano inteiro.",
+          "source": "Muslim, Siyam 204"
+        }
+      ],
+      "eidAdha": [
+        {
+          "id": "eida_001",
+          "text": "A primeira coisa que fazemos neste nosso dia é rezar; depois voltamos e oferecemos o sacrifício.",
+          "source": "Bukhari, Adahi 1; Muslim, Adahi 7"
+        },
+        {
+          "id": "eida_002",
+          "text": "Os dias de Tashriq são dias de comer, beber e recordar Allah.",
+          "source": "Muslim, Siyam 144"
+        },
+        {
+          "id": "eida_003",
+          "text": "Cada povo tem a sua festa, e esta é a nossa festa.",
+          "source": "Bukhari, Eidayn 3; Muslim, Eidayn 16"
+        }
+      ],
+      "arafah": [
+        {
+          "id": "araf_001",
+          "text": "Espero de Allah que o jejum do Dia de Arafah expie os pecados do ano passado e do ano seguinte.",
+          "source": "Muslim, Siyam 196"
+        },
+        {
+          "id": "araf_002",
+          "text": "Não há dia em que Allah liberte mais servos do Fogo do que o Dia de Arafah.",
+          "source": "Muslim, Hajj 436"
+        },
+        {
+          "id": "araf_003",
+          "text": "A melhor súplica é a súplica feita no Dia de Arafah.",
+          "source": "Tirmidhi, Da'awat 122"
+        }
+      ],
+      "ashura": [
+        {
+          "id": "ashr_001",
+          "text": "Espero de Allah que o jejum do Dia de Ashura expie os pecados do ano passado.",
+          "source": "Muslim, Siyam 196"
+        },
+        {
+          "id": "ashr_002",
+          "text": "O melhor jejum depois do Ramadã é o do mês de Allah, Muharram.",
+          "source": "Muslim, Siyam 202"
+        },
+        {
+          "id": "ashr_003",
+          "text": "No Dia de Ashura, o Mensageiro de Allah (que a paz esteja com ele) disse: «Eu estou mais próximo de Musa do que vós.» Jejuou nesse dia e mandou jejuar.",
+          "source": "Bukhari, Sawm 69; Muslim, Siyam 127"
         }
       ]
     }
@@ -1806,6 +2078,74 @@
           "text": "Adorar en las noches benditas es más meritorio que adorar en otras noches.",
           "source": "Tirmidhi, Da'awat 79"
         }
+      ],
+      "eidFitr": [
+        {
+          "id": "eidf_001",
+          "text": "Quien ayuna tiene dos momentos de alegría: cuando rompe su ayuno y cuando se encuentra con su Señor.",
+          "source": "Bujari, Sawm 9; Muslim, Siyam 163"
+        },
+        {
+          "id": "eidf_002",
+          "text": "El día de Eid al-Fitr, el Mensajero de Allah (la paz sea con él) no salía a rezar sin haber comido antes algunos dátiles.",
+          "source": "Bujari, Eidayn 4"
+        },
+        {
+          "id": "eidf_003",
+          "text": "Quien ayuna Ramadán y luego añade seis días de Shawwal es como si hubiera ayunado todo el año.",
+          "source": "Muslim, Siyam 204"
+        }
+      ],
+      "eidAdha": [
+        {
+          "id": "eida_001",
+          "text": "Lo primero que hacemos en este día nuestro es rezar; luego volvemos y ofrecemos el sacrificio.",
+          "source": "Bujari, Adahi 1; Muslim, Adahi 7"
+        },
+        {
+          "id": "eida_002",
+          "text": "Los días de Tashriq son días de comer, beber y recordar a Allah.",
+          "source": "Muslim, Siyam 144"
+        },
+        {
+          "id": "eida_003",
+          "text": "Cada pueblo tiene su fiesta, y esta es nuestra fiesta.",
+          "source": "Bujari, Eidayn 3; Muslim, Eidayn 16"
+        }
+      ],
+      "arafah": [
+        {
+          "id": "araf_001",
+          "text": "Espero de Allah que el ayuno del Día de Arafah expíe los pecados del año pasado y del año siguiente.",
+          "source": "Muslim, Siyam 196"
+        },
+        {
+          "id": "araf_002",
+          "text": "No hay día en que Allah libere a más siervos del Fuego que el Día de Arafah.",
+          "source": "Muslim, Hajj 436"
+        },
+        {
+          "id": "araf_003",
+          "text": "La mejor súplica es la que se hace en el Día de Arafah.",
+          "source": "Tirmidhi, Da'awat 122"
+        }
+      ],
+      "ashura": [
+        {
+          "id": "ashr_001",
+          "text": "Espero de Allah que el ayuno del Día de Ashura expíe los pecados del año pasado.",
+          "source": "Muslim, Siyam 196"
+        },
+        {
+          "id": "ashr_002",
+          "text": "El mejor ayuno después de Ramadán es el del mes de Allah, Muharram.",
+          "source": "Muslim, Siyam 202"
+        },
+        {
+          "id": "ashr_003",
+          "text": "En el Día de Ashura, el Mensajero de Allah (la paz sea con él) dijo: «Yo soy más cercano a Musa que vosotros». Ayunó ese día y mandó ayunarlo.",
+          "source": "Bujari, Sawm 69; Muslim, Siyam 127"
+        }
       ]
     }
   },
@@ -2167,6 +2507,74 @@
           "id": "kan_005",
           "text": "Gottesdienst in gesegneten Nächten ist verdienstvoller als in anderen Nächten.",
           "source": "Tirmidhi, Da'awat 79"
+        }
+      ],
+      "eidFitr": [
+        {
+          "id": "eidf_001",
+          "text": "Der Fastende hat zwei Augenblicke der Freude: wenn er sein Fasten bricht und wenn er seinem Herrn begegnet.",
+          "source": "Bukhari, Sawm 9; Muslim, Siyam 163"
+        },
+        {
+          "id": "eidf_002",
+          "text": "Am Tag des Fastenbrechens ging der Gesandte Allahs (Friede sei mit ihm) nicht zum Gebet hinaus, ohne vorher einige Datteln gegessen zu haben.",
+          "source": "Bukhari, Eidayn 4"
+        },
+        {
+          "id": "eidf_003",
+          "text": "Wer den Ramadan fastet und danach sechs Tage im Schawwal, für den ist es, als hätte er das ganze Jahr gefastet.",
+          "source": "Muslim, Siyam 204"
+        }
+      ],
+      "eidAdha": [
+        {
+          "id": "eida_001",
+          "text": "Das Erste, was wir an diesem Tag tun, ist zu beten; dann kehren wir zurück und bringen das Opfer dar.",
+          "source": "Bukhari, Adahi 1; Muslim, Adahi 7"
+        },
+        {
+          "id": "eida_002",
+          "text": "Die Taschriq-Tage sind Tage des Essens, des Trinkens und des Gedenkens an Allah.",
+          "source": "Muslim, Siyam 144"
+        },
+        {
+          "id": "eida_003",
+          "text": "Jedes Volk hat sein Fest, und dies ist unser Fest.",
+          "source": "Bukhari, Eidayn 3; Muslim, Eidayn 16"
+        }
+      ],
+      "arafah": [
+        {
+          "id": "araf_001",
+          "text": "Ich hoffe von Allah, dass das Fasten am Tag von Arafat die Sünden des vergangenen und des kommenden Jahres tilgt.",
+          "source": "Muslim, Siyam 196"
+        },
+        {
+          "id": "araf_002",
+          "text": "An keinem Tag befreit Allah mehr Diener vom Feuer als am Tag von Arafat.",
+          "source": "Muslim, Hajj 436"
+        },
+        {
+          "id": "araf_003",
+          "text": "Das beste Bittgebet ist das Bittgebet am Tag von Arafat.",
+          "source": "Tirmidhi, Da'awat 122"
+        }
+      ],
+      "ashura": [
+        {
+          "id": "ashr_001",
+          "text": "Ich hoffe von Allah, dass das Fasten am Tag von Aschura die Sünden des vergangenen Jahres tilgt.",
+          "source": "Muslim, Siyam 196"
+        },
+        {
+          "id": "ashr_002",
+          "text": "Das beste Fasten nach dem Ramadan ist das im Monat Allahs, dem Muharram.",
+          "source": "Muslim, Siyam 202"
+        },
+        {
+          "id": "ashr_003",
+          "text": "Am Tag von Aschura sagte der Gesandte Allahs (Friede sei mit ihm): „Ich stehe Musa näher als ihr.“ Er fastete an diesem Tag und trug auf, ihn zu fasten.",
+          "source": "Bukhari, Sawm 69; Muslim, Siyam 127"
         }
       ]
     }
@@ -2530,6 +2938,74 @@
           "text": "Aanbidding in gezegende nachten is verdienstelijker dan in andere nachten.",
           "source": "Tirmidhi, Da'awat 79"
         }
+      ],
+      "eidFitr": [
+        {
+          "id": "eidf_001",
+          "text": "Wie vast heeft twee momenten van vreugde: wanneer hij zijn vasten verbreekt en wanneer hij zijn Heer ontmoet.",
+          "source": "Bukhari, Sawm 9; Muslim, Siyam 163"
+        },
+        {
+          "id": "eidf_002",
+          "text": "Op de dag van het Suikerfeest ging de Boodschapper van Allah (vrede zij met hem) niet naar het gebed voordat hij enkele dadels had gegeten.",
+          "source": "Bukhari, Eidayn 4"
+        },
+        {
+          "id": "eidf_003",
+          "text": "Wie de Ramadan vast en daarna zes dagen van Shawwal vast, is als iemand die het hele jaar heeft gevast.",
+          "source": "Muslim, Siyam 204"
+        }
+      ],
+      "eidAdha": [
+        {
+          "id": "eida_001",
+          "text": "Het eerste wat wij op deze dag doen, is bidden; daarna keren wij terug en brengen wij het offer.",
+          "source": "Bukhari, Adahi 1; Muslim, Adahi 7"
+        },
+        {
+          "id": "eida_002",
+          "text": "De dagen van Tashriq zijn dagen van eten, drinken en het gedenken van Allah.",
+          "source": "Muslim, Siyam 144"
+        },
+        {
+          "id": "eida_003",
+          "text": "Elk volk heeft zijn feest, en dit is ons feest.",
+          "source": "Bukhari, Eidayn 3; Muslim, Eidayn 16"
+        }
+      ],
+      "arafah": [
+        {
+          "id": "araf_001",
+          "text": "Ik hoop van Allah dat het vasten op de Dag van Arafah de zonden van het afgelopen en het komende jaar uitwist.",
+          "source": "Muslim, Siyam 196"
+        },
+        {
+          "id": "araf_002",
+          "text": "Er is geen dag waarop Allah meer dienaren van het Vuur bevrijdt dan de Dag van Arafah.",
+          "source": "Muslim, Hajj 436"
+        },
+        {
+          "id": "araf_003",
+          "text": "De beste smeekbede is de smeekbede op de Dag van Arafah.",
+          "source": "Tirmidhi, Da'awat 122"
+        }
+      ],
+      "ashura": [
+        {
+          "id": "ashr_001",
+          "text": "Ik hoop van Allah dat het vasten op de Dag van Ashura de zonden van het afgelopen jaar uitwist.",
+          "source": "Muslim, Siyam 196"
+        },
+        {
+          "id": "ashr_002",
+          "text": "Het beste vasten na de Ramadan is in de maand van Allah, Muharram.",
+          "source": "Muslim, Siyam 202"
+        },
+        {
+          "id": "ashr_003",
+          "text": "Op de Dag van Ashura zei de Boodschapper van Allah (vrede zij met hem): 'Ik sta dichter bij Musa dan jullie.' Hij vastte die dag en droeg op die dag te vasten.",
+          "source": "Bukhari, Sawm 69; Muslim, Siyam 127"
+        }
       ]
     }
   },
@@ -2891,6 +3367,74 @@
           "id": "kan_005",
           "text": "Îbadeta di şevên pîroz de ji îbadeta di şevên din de bi fezîlettir e.",
           "source": "Tirmidhi, Deavât 79"
+        }
+      ],
+      "eidFitr": [
+        {
+          "id": "eidf_001",
+          "text": "Du kêfxweşiyên kesê bi rojî hene: dema ku rojiya xwe vedike û dema ku digihîje Xwedayê xwe.",
+          "source": "Buxarî, Sevm 9; Muslim, Siyam 163"
+        },
+        {
+          "id": "eidf_002",
+          "text": "Pêxemberê Xwedê (s.x.l.) roja Cejna Remezanê heta çend xurme nexwara, dernediket nimêjê.",
+          "source": "Buxarî, Îdeyn 4"
+        },
+        {
+          "id": "eidf_003",
+          "text": "Kî rojiya Remezanê bigire û paşê şeş rojên meha Şewalê jî lê zêde bike, wekî ku hemû salê rojî girtibe.",
+          "source": "Muslim, Siyam 204"
+        }
+      ],
+      "eidAdha": [
+        {
+          "id": "eida_001",
+          "text": "Îro karê me yê pêşîn ew e ku em nimêj bikin, paşê em vegerin û qurbanê serjê bikin.",
+          "source": "Buxarî, Edahî 1; Muslim, Edahî 7"
+        },
+        {
+          "id": "eida_002",
+          "text": "Rojên Teşrîqê rojên xwarin, vexwarin û bîranîna Xwedê ne.",
+          "source": "Muslim, Siyam 144"
+        },
+        {
+          "id": "eida_003",
+          "text": "Cejna her gelî heye û ev jî cejna me ye.",
+          "source": "Buxarî, Îdeyn 3; Muslim, Îdeyn 16"
+        }
+      ],
+      "arafah": [
+        {
+          "id": "araf_001",
+          "text": "Ez ji Xwedê hêvî dikim ku rojiya roja Arefeyê bibe kefareta gunehên sala borî û sala tê.",
+          "source": "Muslim, Siyam 196"
+        },
+        {
+          "id": "araf_002",
+          "text": "Tu roj tune ye ku Xwedê tê de ji roja Arefeyê bêtir evdan ji agir azad bike.",
+          "source": "Muslim, Hec 436"
+        },
+        {
+          "id": "araf_003",
+          "text": "Duaya herî bi xêr duaya roja Arefeyê ye.",
+          "source": "Tirmizî, Deawat 122"
+        }
+      ],
+      "ashura": [
+        {
+          "id": "ashr_001",
+          "text": "Ez ji Xwedê hêvî dikim ku rojiya roja Aşûrayê bibe kefareta gunehên sala borî.",
+          "source": "Muslim, Siyam 196"
+        },
+        {
+          "id": "ashr_002",
+          "text": "Piştî Remezanê rojiya herî bi fezîlet rojiya meha Xwedê, Muherremê ye.",
+          "source": "Muslim, Siyam 202"
+        },
+        {
+          "id": "ashr_003",
+          "text": "Pêxemberê Xwedê (s.x.l.) di roja Aşûrayê de got: \"Ez ji we nêzîktirî Mûsa me.\" Wê rojê rojî girt û ferman da ku bê girtin.",
+          "source": "Buxarî, Sevm 69; Muslim, Siyam 127"
         }
       ]
     }
@@ -3254,6 +3798,74 @@
           "text": "پەرستش لە شەوە پیرۆزەکاندا لە شەوانی تر بەفەزڵترە.",
           "source": "Tirmizî, Deavât 79"
         }
+      ],
+      "eidFitr": [
+        {
+          "id": "eidf_001",
+          "text": "ڕۆژووەوان دوو خۆشیی هەیە: کاتێک ڕۆژووەکەی دەشکێنێت و کاتێک بە پەروەردگاری دەگات.",
+          "source": "Buhârî, Savm 9; Müslim, Sıyâm 163"
+        },
+        {
+          "id": "eidf_002",
+          "text": "پێغەمبەری خوا ﷺ لە ڕۆژی جەژنی ڕەمەزاندا نەدەچوو بۆ نوێژ تا چەند خورمایەکی نەخواردایە.",
+          "source": "Buhârî, Îdeyn 4"
+        },
+        {
+          "id": "eidf_003",
+          "text": "هەر کەسێک ڕەمەزان بەڕۆژوو بێت و پاشان شەش ڕۆژی شەووالی بەدوادا بگرێت، وەک ئەوە وایە هەموو ساڵەکە بەڕۆژوو بووبێت.",
+          "source": "Müslim, Sıyâm 204"
+        }
+      ],
+      "eidAdha": [
+        {
+          "id": "eida_001",
+          "text": "یەکەم کارێک کە لەم ڕۆژەماندا دەیکەین نوێژکردنە، پاشان دەگەڕێینەوە و قوربانی دەکەین.",
+          "source": "Buhârî, Edâhî 1; Müslim, Edâhî 7"
+        },
+        {
+          "id": "eida_002",
+          "text": "ڕۆژانی تەشریق ڕۆژانی خواردن و خواردنەوە و یادی خوان.",
+          "source": "Müslim, Sıyâm 144"
+        },
+        {
+          "id": "eida_003",
+          "text": "هەموو گەلێک جەژنێکی هەیە و ئەمەش جەژنی ئێمەیە.",
+          "source": "Buhârî, Îdeyn 3; Müslim, Îdeyn 16"
+        }
+      ],
+      "arafah": [
+        {
+          "id": "araf_001",
+          "text": "ئومێدم بە خوا هەیە کە ڕۆژووی ڕۆژی عەڕەفە ببێتە کەفارەتی گوناهەکانی ساڵی ڕابردوو و ساڵی داهاتوو.",
+          "source": "Müslim, Sıyâm 196"
+        },
+        {
+          "id": "araf_002",
+          "text": "هیچ ڕۆژێک نییە خوا تێیدا لە ڕۆژی عەڕەفە زیاتر بەندە لە ئاگر ئازاد بکات.",
+          "source": "Müslim, Hac 436"
+        },
+        {
+          "id": "araf_003",
+          "text": "باشترین نزا، نزای ڕۆژی عەڕەفەیە.",
+          "source": "Tirmizî, Deavât 122"
+        }
+      ],
+      "ashura": [
+        {
+          "id": "ashr_001",
+          "text": "ئومێدم بە خوا هەیە کە ڕۆژووی ڕۆژی عاشورا ببێتە کەفارەتی گوناهەکانی ساڵی ڕابردوو.",
+          "source": "Müslim, Sıyâm 196"
+        },
+        {
+          "id": "ashr_002",
+          "text": "باشترین ڕۆژوو لە دوای ڕەمەزان، ڕۆژووی مانگی خوا موحەڕەمە.",
+          "source": "Müslim, Sıyâm 202"
+        },
+        {
+          "id": "ashr_003",
+          "text": "پێغەمبەری خوا ﷺ لە ڕۆژی عاشورادا فەرمووی: «من لە ئێوە لە مووسا نزیکترم.» ئەو ڕۆژە بەڕۆژوو بوو و فەرمانی دا بە ڕۆژووگرتنی.",
+          "source": "Buhârî, Savm 69; Müslim, Sıyâm 127"
+        }
       ]
     }
   },
@@ -3615,6 +4227,74 @@
           "id": "kan_005",
           "text": "L'adoration durant les nuits bénies est plus méritoire que durant les autres nuits.",
           "source": "Tirmidhi, Daawat 79"
+        }
+      ],
+      "eidFitr": [
+        {
+          "id": "eidf_001",
+          "text": "Le jeûneur a deux moments de joie : lorsqu'il rompt son jeûne et lorsqu'il rencontre son Seigneur.",
+          "source": "Boukhari, Sawm 9; Muslim, Siyam 163"
+        },
+        {
+          "id": "eidf_002",
+          "text": "Le jour de l'Aïd al-Fitr, le Messager d'Allah (paix sur lui) ne sortait pas prier avant d'avoir mangé quelques dattes.",
+          "source": "Boukhari, Eidayn 4"
+        },
+        {
+          "id": "eidf_003",
+          "text": "Celui qui jeûne le Ramadan puis le fait suivre de six jours de Chawwal est comme s'il avait jeûné toute l'année.",
+          "source": "Muslim, Siyam 204"
+        }
+      ],
+      "eidAdha": [
+        {
+          "id": "eida_001",
+          "text": "La première chose que nous faisons en ce jour est de prier, puis nous rentrons et offrons le sacrifice.",
+          "source": "Boukhari, Adahi 1; Muslim, Adahi 7"
+        },
+        {
+          "id": "eida_002",
+          "text": "Les jours de Tachriq sont des jours où l'on mange, où l'on boit et où l'on évoque Allah.",
+          "source": "Muslim, Siyam 144"
+        },
+        {
+          "id": "eida_003",
+          "text": "Chaque peuple a sa fête, et celle-ci est la nôtre.",
+          "source": "Boukhari, Eidayn 3; Muslim, Eidayn 16"
+        }
+      ],
+      "arafah": [
+        {
+          "id": "araf_001",
+          "text": "J'espère d'Allah que le jeûne du jour d'Arafat expie les péchés de l'année passée et de l'année à venir.",
+          "source": "Muslim, Siyam 196"
+        },
+        {
+          "id": "araf_002",
+          "text": "Il n'est pas de jour où Allah affranchit plus de serviteurs du Feu que le jour d'Arafat.",
+          "source": "Muslim, Hajj 436"
+        },
+        {
+          "id": "araf_003",
+          "text": "La meilleure invocation est celle du jour d'Arafat.",
+          "source": "Tirmidhi, Da'awat 122"
+        }
+      ],
+      "ashura": [
+        {
+          "id": "ashr_001",
+          "text": "J'espère d'Allah que le jeûne du jour d'Achoura expie les péchés de l'année passée.",
+          "source": "Muslim, Siyam 196"
+        },
+        {
+          "id": "ashr_002",
+          "text": "Le meilleur jeûne après le Ramadan est celui du mois d'Allah, Mouharram.",
+          "source": "Muslim, Siyam 202"
+        },
+        {
+          "id": "ashr_003",
+          "text": "Le jour d'Achoura, le Messager d'Allah (paix sur lui) dit : « Je suis plus proche de Moussa que vous. » Il jeûna ce jour et ordonna de le jeûner.",
+          "source": "Boukhari, Sawm 69; Muslim, Siyam 127"
         }
       ]
     }
@@ -3978,6 +4658,74 @@
           "text": "Поклонение в благословенные ночи достойнее, чем в другие ночи.",
           "source": "Тирмизи, Даават 79"
         }
+      ],
+      "eidFitr": [
+        {
+          "id": "eidf_001",
+          "text": "У постящегося есть две радости: когда он разговляется и когда встречает своего Господа.",
+          "source": "Бухари, Саум 9; Муслим, Сиям 163"
+        },
+        {
+          "id": "eidf_002",
+          "text": "В день Ураза-байрама Посланник Аллаха (мир ему) не выходил на молитву, не съев несколько фиников.",
+          "source": "Бухари, Идайн 4"
+        },
+        {
+          "id": "eidf_003",
+          "text": "Кто постился в Рамадан и затем добавил шесть дней шавваля, тот словно постился весь год.",
+          "source": "Муслим, Сиям 204"
+        }
+      ],
+      "eidAdha": [
+        {
+          "id": "eida_001",
+          "text": "Первое, что мы делаем в этот день, — совершаем молитву, а затем возвращаемся и приносим жертву.",
+          "source": "Бухари, Адахи 1; Муслим, Адахи 7"
+        },
+        {
+          "id": "eida_002",
+          "text": "Дни ташрика — это дни еды, питья и поминания Аллаха.",
+          "source": "Муслим, Сиям 144"
+        },
+        {
+          "id": "eida_003",
+          "text": "У каждого народа есть праздник, а это — наш праздник.",
+          "source": "Бухари, Идайн 3; Муслим, Идайн 16"
+        }
+      ],
+      "arafah": [
+        {
+          "id": "araf_001",
+          "text": "Я надеюсь, что за пост в день Арафата Аллах простит грехи прошедшего и будущего года.",
+          "source": "Муслим, Сиям 196"
+        },
+        {
+          "id": "araf_002",
+          "text": "Нет дня, в который Аллах освобождает от Огня больше рабов, чем в день Арафата.",
+          "source": "Муслим, Хадж 436"
+        },
+        {
+          "id": "araf_003",
+          "text": "Лучшая мольба — это мольба в день Арафата.",
+          "source": "Тирмизи, Даават 122"
+        }
+      ],
+      "ashura": [
+        {
+          "id": "ashr_001",
+          "text": "Я надеюсь, что за пост в день Ашура Аллах простит грехи прошедшего года.",
+          "source": "Муслим, Сиям 196"
+        },
+        {
+          "id": "ashr_002",
+          "text": "Лучший пост после Рамадана — в месяц Аллаха мухаррам.",
+          "source": "Муслим, Сиям 202"
+        },
+        {
+          "id": "ashr_003",
+          "text": "В день Ашура Посланник Аллаха (мир ему) сказал: «Я ближе к Мусе, чем вы». Он постился в этот день и велел поститься.",
+          "source": "Бухари, Саум 69; Муслим, Сиям 127"
+        }
       ]
     }
   },
@@ -4339,6 +5087,74 @@
           "id": "kan_005",
           "text": "Beribadah pada malam-malam mulia lebih utama daripada beribadah pada malam-malam lainnya.",
           "source": "Tirmidzi, Dakwah 79"
+        }
+      ],
+      "eidFitr": [
+        {
+          "id": "eidf_001",
+          "text": "Orang yang berpuasa memiliki dua kegembiraan: ketika berbuka dan ketika bertemu Tuhannya.",
+          "source": "Bukhari, Sawm 9; Muslim, Siyam 163"
+        },
+        {
+          "id": "eidf_002",
+          "text": "Pada hari Idulfitri, Rasulullah ﷺ tidak berangkat salat sebelum makan beberapa butir kurma.",
+          "source": "Bukhari, Idain 4"
+        },
+        {
+          "id": "eidf_003",
+          "text": "Siapa yang berpuasa Ramadan lalu mengiringinya dengan enam hari di bulan Syawal, ia seperti berpuasa sepanjang tahun.",
+          "source": "Muslim, Siyam 204"
+        }
+      ],
+      "eidAdha": [
+        {
+          "id": "eida_001",
+          "text": "Yang pertama kita lakukan pada hari ini adalah salat, kemudian kita pulang dan menyembelih kurban.",
+          "source": "Bukhari, Adahi 1; Muslim, Adahi 7"
+        },
+        {
+          "id": "eida_002",
+          "text": "Hari-hari Tasyrik adalah hari makan, minum, dan mengingat Allah.",
+          "source": "Muslim, Siyam 144"
+        },
+        {
+          "id": "eida_003",
+          "text": "Setiap kaum memiliki hari raya, dan inilah hari raya kita.",
+          "source": "Bukhari, Idain 3; Muslim, Idain 16"
+        }
+      ],
+      "arafah": [
+        {
+          "id": "araf_001",
+          "text": "Aku berharap kepada Allah agar puasa hari Arafah menghapus dosa setahun yang lalu dan setahun yang akan datang.",
+          "source": "Muslim, Siyam 196"
+        },
+        {
+          "id": "araf_002",
+          "text": "Tidak ada hari ketika Allah membebaskan lebih banyak hamba dari neraka selain hari Arafah.",
+          "source": "Muslim, Haji 436"
+        },
+        {
+          "id": "araf_003",
+          "text": "Sebaik-baik doa adalah doa pada hari Arafah.",
+          "source": "Tirmidzi, Da'awat 122"
+        }
+      ],
+      "ashura": [
+        {
+          "id": "ashr_001",
+          "text": "Aku berharap kepada Allah agar puasa hari Asyura menghapus dosa setahun yang lalu.",
+          "source": "Muslim, Siyam 196"
+        },
+        {
+          "id": "ashr_002",
+          "text": "Puasa yang paling utama setelah Ramadan adalah puasa di bulan Allah, Muharam.",
+          "source": "Muslim, Siyam 202"
+        },
+        {
+          "id": "ashr_003",
+          "text": "Pada hari Asyura Rasulullah ﷺ bersabda, \"Aku lebih dekat kepada Musa daripada kalian.\" Beliau berpuasa pada hari itu dan memerintahkannya.",
+          "source": "Bukhari, Sawm 69; Muslim, Siyam 127"
         }
       ]
     }
@@ -4702,6 +5518,74 @@
           "text": "मुबारक रातों में इबादत करना दूसरी रातों में इबादत करने से ज़्यादा फ़ज़ीलत वाला है।",
           "source": "तिर्मिज़ी, दावत ७९"
         }
+      ],
+      "eidFitr": [
+        {
+          "id": "eidf_001",
+          "text": "रोज़ेदार के लिए दो ख़ुशियाँ हैं: एक जब वह रोज़ा खोलता है और दूसरी जब वह अपने रब से मिलेगा।",
+          "source": "बुखारी, सॉम ९; मुस्लिम, सियाम १६३"
+        },
+        {
+          "id": "eidf_002",
+          "text": "ईद-उल-फ़ित्र के दिन अल्लाह के रसूल ﷺ कुछ खजूरें खाए बिना नमाज़ के लिए नहीं निकलते थे।",
+          "source": "बुखारी, ईदैन ४"
+        },
+        {
+          "id": "eidf_003",
+          "text": "जिसने रमज़ान के रोज़े रखे और उसके बाद शव्वाल के छह रोज़े रखे, वह ऐसा है जैसे उसने पूरे साल रोज़े रखे।",
+          "source": "मुस्लिम, सियाम २०४"
+        }
+      ],
+      "eidAdha": [
+        {
+          "id": "eida_001",
+          "text": "आज के दिन हम सबसे पहले नमाज़ पढ़ते हैं, फिर लौटकर क़ुर्बानी करते हैं।",
+          "source": "बुखारी, अज़ाही १; मुस्लिम, अज़ाही ७"
+        },
+        {
+          "id": "eida_002",
+          "text": "तशरीक़ के दिन खाने, पीने और अल्लाह को याद करने के दिन हैं।",
+          "source": "मुस्लिम, सियाम १४४"
+        },
+        {
+          "id": "eida_003",
+          "text": "हर क़ौम की एक ईद होती है और यह हमारी ईद है।",
+          "source": "बुखारी, ईदैन ३; मुस्लिम, ईदैन १६"
+        }
+      ],
+      "arafah": [
+        {
+          "id": "araf_001",
+          "text": "मुझे अल्लाह से उम्मीद है कि अराफात के दिन का रोज़ा पिछले साल और आने वाले साल के गुनाहों का कफ़्फ़ारा बनेगा।",
+          "source": "मुस्लिम, सियाम १९६"
+        },
+        {
+          "id": "araf_002",
+          "text": "ऐसा कोई दिन नहीं जिसमें अल्लाह अराफात के दिन से ज़्यादा बंदों को आग से आज़ाद करता हो।",
+          "source": "मुस्लिम, हज ४३६"
+        },
+        {
+          "id": "araf_003",
+          "text": "सबसे बेहतर दुआ अराफात के दिन की दुआ है।",
+          "source": "तिर्मिज़ी, दअवात १२२"
+        }
+      ],
+      "ashura": [
+        {
+          "id": "ashr_001",
+          "text": "मुझे अल्लाह से उम्मीद है कि आशूरा के दिन का रोज़ा पिछले साल के गुनाहों का कफ़्फ़ारा बनेगा।",
+          "source": "मुस्लिम, सियाम १९६"
+        },
+        {
+          "id": "ashr_002",
+          "text": "रमज़ान के बाद सबसे अफ़ज़ल रोज़ा अल्लाह के महीने मुहर्रम का रोज़ा है।",
+          "source": "मुस्लिम, सियाम २०२"
+        },
+        {
+          "id": "ashr_003",
+          "text": "आशूरा के दिन अल्लाह के रसूल ﷺ ने फ़रमाया: \"मैं मूसा से तुमसे ज़्यादा क़रीब हूँ।\" आपने उस दिन रोज़ा रखा और रोज़ा रखने का हुक्म दिया।",
+          "source": "बुखारी, सॉम ६९; मुस्लिम, सियाम १२७"
+        }
       ]
     }
   },
@@ -5063,6 +5947,74 @@
           "id": "kan_005",
           "text": "Ibada a darare masu albarka ta fi falala a kan ibada a wasu darare.",
           "source": "Tirmizi, Addu'o'i 79"
+        }
+      ],
+      "eidFitr": [
+        {
+          "id": "eidf_001",
+          "text": "Mai azumi yana da farin ciki biyu: lokacin da ya yi buɗa baki da lokacin da ya haɗu da Ubangijinsa.",
+          "source": "Bukhari, Azumi 9; Muslim, Azumi 163"
+        },
+        {
+          "id": "eidf_002",
+          "text": "A ranar Ƙaramar Sallah, Manzon Allah (SAW) ba ya fita zuwa salla sai ya ci dabino.",
+          "source": "Bukhari, Idi 4"
+        },
+        {
+          "id": "eidf_003",
+          "text": "Duk wanda ya azumci Ramadan sannan ya bi shi da kwana shida na Shawwal, kamar ya yi azumin shekara gaba ɗaya ne.",
+          "source": "Muslim, Azumi 204"
+        }
+      ],
+      "eidAdha": [
+        {
+          "id": "eida_001",
+          "text": "Abu na farko da muke yi a wannan rana tamu shi ne salla, sannan mu koma mu yi layya.",
+          "source": "Bukhari, Layya 1; Muslim, Layya 7"
+        },
+        {
+          "id": "eida_002",
+          "text": "Kwanakin Tashriƙ kwanaki ne na ci, da sha, da ambaton Allah.",
+          "source": "Muslim, Azumi 144"
+        },
+        {
+          "id": "eida_003",
+          "text": "Kowace al'umma tana da idinta, wannan kuma shi ne idinmu.",
+          "source": "Bukhari, Idi 3; Muslim, Idi 16"
+        }
+      ],
+      "arafah": [
+        {
+          "id": "araf_001",
+          "text": "Ina fata daga Allah cewa azumin ranar Arfa zai kankare zunuban shekarar da ta gabata da shekara mai zuwa.",
+          "source": "Muslim, Azumi 196"
+        },
+        {
+          "id": "araf_002",
+          "text": "Babu ranar da Allah Yake 'yanta bayi daga Wuta fiye da ranar Arfa.",
+          "source": "Muslim, Hajji 436"
+        },
+        {
+          "id": "araf_003",
+          "text": "Mafi alherin addu'a ita ce addu'ar ranar Arfa.",
+          "source": "Tirmidhi, Addu'o'i 122"
+        }
+      ],
+      "ashura": [
+        {
+          "id": "ashr_001",
+          "text": "Ina fata daga Allah cewa azumin ranar Ashura zai kankare zunuban shekarar da ta gabata.",
+          "source": "Muslim, Azumi 196"
+        },
+        {
+          "id": "ashr_002",
+          "text": "Mafificin azumi bayan Ramadan shi ne na watan Allah, Muharram.",
+          "source": "Muslim, Azumi 202"
+        },
+        {
+          "id": "ashr_003",
+          "text": "A ranar Ashura Manzon Allah (SAW) ya ce: \"Na fi ku kusanci da Musa.\" Ya yi azumi a ranar, kuma ya yi umarni da a yi.",
+          "source": "Bukhari, Azumi 69; Muslim, Azumi 127"
         }
       ]
     }
