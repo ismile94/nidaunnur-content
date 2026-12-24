@@ -1,0 +1,703 @@
+{
+  "version": 1,
+  "tr": {
+    "regaip": {
+      "title": "Regaip Kandili",
+      "body": "Üç ayların müjdecisi, Recep ayının ilk cuma gecesi.\n\nKandiliniz mübarek olsun."
+    },
+    "mirac": {
+      "title": "Miraç Kandili",
+      "body": "Peygamber Efendimizin (s.a.v.) İsrâ ve Mirac’ının, beş vakit namazın farz kılınışının yıl dönümü.\n\nKandiliniz mübarek olsun."
+    },
+    "berat": {
+      "title": "Berat Kandili",
+      "body": "Af ve mağfiret dilenen mübarek Şaban gecesi. Tövbe, dua ve Kur’an ile değerlendirmek için güzel bir vakit.\n\nKandiliniz mübarek olsun."
+    },
+    "ramadan": {
+      "title": "Hoş Geldin Ramazan",
+      "body": "Rahmet, mağfiret ve bereket ayına kavuştuk.\n\nHayırlı Ramazanlar."
+    },
+    "kadir": {
+      "title": "Kadir Gecesi",
+      "body": "Bin aydan hayırlı gece.\n\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي\n\nKandiliniz mübarek olsun."
+    },
+    "eidFitr": {
+      "title": "Ramazan Bayramı",
+      "body": "Bayramınız mübarek olsun. Ramazan’da tuttuğunuz oruçlar ve ettiğiniz dualar kabul olsun.\n\nSevdiklerinizle huzurlu bir bayram dileriz."
+    },
+    "hijriNewYear": {
+      "title": "Hicri Yılbaşı",
+      "body": "Yeni hicri yılın ilk günü. Niyetleri yenilemek ve tövbeyle başlamak için bereketli bir an.\n\nYeni hicri yılınız hayırlı olsun."
+    },
+    "ashura": {
+      "title": "Aşure Günü",
+      "body": "Hz. Musa'nın Firavun'dan kurtuluşunun yıl dönümü. Oruç tutmak sünnettir."
+    },
+    "mevlid": {
+      "title": "Mevlid Kandili",
+      "body": "Hz. Muhammed Mustafa (s.a.v.)'nin dünyaya teşrif ettiği mübarek gün. Salat-ü selam ve siyer okumak için bereketli vakit.\n\nKandiliniz mübarek olsun."
+    },
+    "arafahEve": {
+      "title": "Yarın Arefe Günü",
+      "body": "Rahmet ve mağfiret kapılarının açıldığı mübarek bir zaman dilimi.\n\nBu günü; geçmiş ve gelecek bir yılın günahlarına kefaret olacağı müjdelenen oruçla karşılamanız, tövbe ve istiğfar, Kur'an-ı Kerim tilaveti, zikir, sadaka vermek ve kırgınlıkları gidermek ile ihya etmeniz tavsiye edilir.\n\nDualarınızın kabul olması niyazıyla…"
+    },
+    "arafah": {
+      "title": "Arefe Günü",
+      "body": "Bugün Arefe günüdür.\n\nRabb'inize yönelerek dua etmeniz, istiğfar etmeniz, Kur'an-ı Kerim okumanız, zikir çekmeniz, sadaka vermeniz ve kırgınlıkları gidererek kalpleri birleştirmeniz tavsiye edilir.\n\nBu mübarek günün rahmetini kalbinizde hissedebilmeniz dileğiyle…"
+    },
+    "eidAdha": {
+      "title": "Kurban Bayramı",
+      "body": "Kurban Bayramınız mübarek olsun.\n\nRabbimiz; ibadetlerinizi kabul etsin, evlerinize huzur, kalplerinize sekinet ve sofralarınıza bereket ihsan etsin.\n\nSevdiklerinizle birlikte hayırlı ve huzurlu bir bayram geçirmeniz dileğiyle…"
+    }
+  },
+  "en": {
+    "regaip": {
+      "title": "Night of Raghaib",
+      "body": "The first Friday night of Rajab, which opens the way to Ramadan.\n\nMay this night be blessed for you."
+    },
+    "mirac": {
+      "title": "Night of Isra and Mi'raj",
+      "body": "The anniversary of the Prophet's miraculous night journey and ascension. The five daily prayers were made obligatory on this night.\n\nMay this night be blessed for you."
+    },
+    "berat": {
+      "title": "Night of Bara'ah",
+      "body": "The blessed night when annual decrees are reportedly recorded. A night of forgiveness and spiritual renewal.\n\nMay this night be blessed for you."
+    },
+    "ramadan": {
+      "title": "Welcome, Ramadan",
+      "body": "The first day of Ramadan is upon us, the month of mercy and forgiveness.\n\nRamadan Mubarak."
+    },
+    "kadir": {
+      "title": "Laylat al-Qadr",
+      "body": "The night that is better than a thousand months.\n\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي\n\nMay this night be blessed for you."
+    },
+    "eidFitr": {
+      "title": "Eid al-Fitr",
+      "body": "Eid Mubarak. May your fasts and prayers be accepted.\n\nWe wish you a peaceful Eid with your loved ones."
+    },
+    "hijriNewYear": {
+      "title": "Islamic New Year",
+      "body": "The first day of the new Hijri year. A blessed moment to renew intentions and begin with repentance.\n\nMay the new Hijri year bring you goodness."
+    },
+    "ashura": {
+      "title": "Day of Ashura",
+      "body": "The anniversary of Prophet Moses' liberation from Pharaoh. Fasting is Sunnah."
+    },
+    "mevlid": {
+      "title": "Mawlid al-Nabi",
+      "body": "The blessed day of the birth of Prophet Muhammad ﷺ. A time for sending blessings and reading his biography.\n\nMay this night be blessed for you."
+    },
+    "arafahEve": {
+      "title": "Tomorrow Is the Day of Arafah",
+      "body": "A blessed time when the gates of mercy and forgiveness are opened.\n\nIt is recommended to honor this day by welcoming it with the fast that is promised to expiate the sins of the past and coming year, along with repentance and seeking forgiveness, reciting the Qur'an, remembrance of Allah, giving charity, and reconciling grievances.\n\nMay your supplications be accepted…"
+    },
+    "arafah": {
+      "title": "Day of Arafah",
+      "body": "Today is the Day of Arafah.\n\nIt is recommended that you turn to your Lord in supplication, seek forgiveness, recite the Qur'an, engage in remembrance, give charity, and reconcile grievances to unite hearts.\n\nMay you feel the mercy of this blessed day in your heart…"
+    },
+    "eidAdha": {
+      "title": "Eid al-Adha",
+      "body": "May your Eid al-Adha be blessed.\n\nMay our Lord accept your worship, grant peace to your homes, tranquility to your hearts, and barakah to your tables.\n\nMay you spend a blessed and peaceful Eid with your loved ones…"
+    }
+  },
+  "ar": {
+    "regaip": {
+      "title": "ليلة الرغائب",
+      "body": "أول ليلة جمعة من شهر رجب، وبشارة بقدوم رمضان.\n\nنسأل الله أن يبارك لكم في هذه الليلة."
+    },
+    "mirac": {
+      "title": "ليلة الإسراء والمعراج",
+      "body": "ذكرى الرحلة المعجزة والمعراج. في هذه الليلة فُرضت الصلوات الخمس.\n\nنسأل الله أن يبارك لكم في هذه الليلة."
+    },
+    "berat": {
+      "title": "ليلة النصف من شعبان",
+      "body": "الليلة المباركة التي يُقال إن المقادير السنوية تُكتب فيها. ليلة المغفرة والتجدد الروحي.\n\nنسأل الله أن يبارك لكم في هذه الليلة."
+    },
+    "ramadan": {
+      "title": "أهلاً رمضان",
+      "body": "أقبل أول أيام رمضان، شهر الرحمة والمغفرة.\n\nرمضان مبارك."
+    },
+    "kadir": {
+      "title": "ليلة القدر",
+      "body": "ليلة خير من ألف شهر.\n\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي\n\nنسأل الله أن يبارك لكم في هذه الليلة."
+    },
+    "eidFitr": {
+      "title": "عيد الفطر",
+      "body": "عيد فطر مبارك. تقبل الله صيامكم ودعاءكم.\n\nنتمنى لكم عيداً هانئاً مع أحبائكم."
+    },
+    "hijriNewYear": {
+      "title": "رأس السنة الهجرية",
+      "body": "اليوم الأول من العام الهجري الجديد. لحظة مباركة لتجديد النيات والبداية بالتوبة.\n\nعام هجري مبارك."
+    },
+    "ashura": {
+      "title": "يوم عاشوراء",
+      "body": "ذكرى نجاة النبي موسى ﷺ من فرعون. صيام هذا اليوم سنة مؤكدة."
+    },
+    "mevlid": {
+      "title": "المولد النبوي الشريف",
+      "body": "اليوم المبارك بمولد النبي محمد ﷺ. وقت الإكثار من الصلاة والسلام عليه وقراءة سيرته.\n\nنسأل الله أن يبارك لكم في هذه الليلة."
+    },
+    "arafahEve": {
+      "title": "غداً يوم عرفة",
+      "body": "وقت مبارك تُفتح فيه أبواب الرحمة والمغفرة.\n\nيُستحب أن تحيّوا هذا اليوم بصيامٍ وُعد أن يكفر عن ذنوب سنة ماضية وسنة قادمة، مع التوبة والاستغفار وقراءة القرآن الكريم والذكر والصدقة وإصلاح ذات البين.\n\nنسأل الله أن يتقبل دعاءكم…"
+    },
+    "arafah": {
+      "title": "يوم عرفة",
+      "body": "اليوم يوم عرفة.\n\nيُستحب أن تتوجهوا إلى ربكم بالدعاء والاستغفار وقراءة القرآن والذكر والصدقة وإصلاح ذات البين لتوحيد القلوب.\n\nنسأل الله أن تشعروا برحمة هذا اليوم المبارك في قلوبكم…"
+    },
+    "eidAdha": {
+      "title": "عيد الأضحى",
+      "body": "عيد أضحى مبارك.\n\nتقبل الله منكم عباداتكم، وأسكن بيوتكم الطمأنينة، وقلوبكم السكينة، وبارك موائدكم.\n\nأتمنى لكم عيداً سعيداً ومطمئناً مع أحبائكم…"
+    }
+  },
+  "de": {
+    "regaip": {
+      "title": "Nacht der Ragha'ib",
+      "body": "Die erste Freitagnacht im Radschab, die den Weg zum Ramadan öffnet.\n\nMöge diese Nacht für euch gesegnet sein."
+    },
+    "mirac": {
+      "title": "Nacht der Isra und Mi'raj",
+      "body": "Der Jahrestag der wunderbaren Nachtreise und Himmelfahrt des Propheten ﷺ. Die fünf täglichen Gebete wurden in dieser Nacht zur Pflicht gemacht.\n\nMöge diese Nacht für euch gesegnet sein."
+    },
+    "berat": {
+      "title": "Nacht der Bara'ah",
+      "body": "Die gesegnete Nacht, in der die jährlichen Dekrete aufgezeichnet werden sollen. Eine Nacht der Vergebung und spirituellen Erneuerung.\n\nMöge diese Nacht für euch gesegnet sein."
+    },
+    "ramadan": {
+      "title": "Willkommen, Ramadan",
+      "body": "Der erste Tag des Ramadan steht bevor, des Monats der Barmherzigkeit und Vergebung.\n\nRamadan Mubarak."
+    },
+    "kadir": {
+      "title": "Laylat al-Qadr",
+      "body": "Die Nacht, die besser ist als tausend Monate.\n\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي\n\nMöge diese Nacht für euch gesegnet sein."
+    },
+    "eidFitr": {
+      "title": "Fest des Fastenbrechens",
+      "body": "Eid Mubarak. Mögen euer Fasten und eure Gebete angenommen werden.\n\nWir wünschen euch ein friedvolles Fest mit euren Liebsten."
+    },
+    "hijriNewYear": {
+      "title": "Islamisches Neujahr",
+      "body": "Der erste Tag des neuen Hijri-Jahres. Ein gesegneter Moment, um Absichten zu erneuern und mit Reue zu beginnen.\n\nMöge das neue Hidschra-Jahr euch Gutes bringen."
+    },
+    "ashura": {
+      "title": "Tag von Aschura",
+      "body": "Der Jahrestag der Befreiung von Prophet Musa aus der Hand des Pharaos. Fasten ist Sunna."
+    },
+    "mevlid": {
+      "title": "Mawlid al-Nabi",
+      "body": "Der gesegnete Tag der Geburt des Propheten Muhammad ﷺ. Eine Zeit, um Segenswünsche zu senden und seine Biografie zu lesen.\n\nMöge diese Nacht für euch gesegnet sein."
+    },
+    "arafahEve": {
+      "title": "Morgen ist der Tag von Arafat",
+      "body": "Eine gesegnete Zeit, in der die Tore der Barmherzigkeit und Vergebung geöffnet werden.\n\nEs wird empfohlen, diesen Tag mit dem Fasten zu begrüßen, das als Sühne für die Sünden des vergangenen und des kommenden Jahres verheißen ist, sowie mit Reue, Istighfar, Koranrezitation, Dhikr, Almosen und Versöhnung von Zwistigkeiten zu verbringen.\n\nMögen eure Bittgebete erhört werden…"
+    },
+    "arafah": {
+      "title": "Tag von Arafat",
+      "body": "Heute ist der Tag von Arafat.\n\nEs wird empfohlen, euch in Gebet zu eurem Herrn zu wenden, um Vergebung zu bitten, den Koran zu lesen, Dhikr zu halten, Almosen zu geben und Zwistigkeiten beizulegen, um die Herzen zu vereinen.\n\nMöget ihr die Barmherzigkeit dieses gesegneten Tages in eurem Herzen spüren…"
+    },
+    "eidAdha": {
+      "title": "Opferfest",
+      "body": "Ein gesegnetes Opferfest.\n\nMöge unser Herr eure Gottesdienste annehmen, euren Häusern Frieden, euren Herzen Gelassenheit und euren Tischen Segen schenken.\n\nMöget ihr ein gesegnetes und friedvolles Fest mit euren Liebsten verbringen…"
+    }
+  },
+  "es": {
+    "regaip": {
+      "title": "Noche de Raghaib",
+      "body": "La primera noche de viernes de Rayab, que abre el camino hacia Ramadán.\n\nQue esta noche sea bendita para vosotros."
+    },
+    "mirac": {
+      "title": "Noche del Isra y Mi'raj",
+      "body": "El aniversario del viaje nocturno milagroso del Profeta y su ascensión. Las cinco oraciones diarias fueron declaradas obligatorias en esta noche.\n\nQue esta noche sea bendita para vosotros."
+    },
+    "berat": {
+      "title": "Noche de Bara'ah",
+      "body": "La bendita noche en que se dice que se registran los decretos anuales. Una noche de perdón y renovación espiritual.\n\nQue esta noche sea bendita para vosotros."
+    },
+    "ramadan": {
+      "title": "Bienvenido, Ramadán",
+      "body": "Llega el primer día de Ramadán, el mes de la misericordia y el perdón.\n\nRamadán Mubarak."
+    },
+    "kadir": {
+      "title": "Laylat al-Qadr",
+      "body": "La noche que es mejor que mil meses.\n\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي\n\nQue esta noche sea bendita para vosotros."
+    },
+    "eidFitr": {
+      "title": "Eid al-Fitr",
+      "body": "Eid Mubarak. Que vuestros ayunos y oraciones sean aceptados.\n\nOs deseamos un Eid en paz con vuestros seres queridos."
+    },
+    "hijriNewYear": {
+      "title": "Año Nuevo Islámico",
+      "body": "El primer día del nuevo año Hijri. Un momento bendito para renovar intenciones y comenzar con arrepentimiento.\n\nQue el nuevo año de la Hégira os traiga bien."
+    },
+    "ashura": {
+      "title": "Día de Ashura",
+      "body": "El aniversario de la liberación del Profeta Moisés del Faraón. Ayunar es Sunnah."
+    },
+    "mevlid": {
+      "title": "Mawlid al-Nabi",
+      "body": "El bendito día del nacimiento del Profeta Muhammad ﷺ. Un momento para enviar bendiciones y leer su biografía.\n\nQue esta noche sea bendita para vosotros."
+    },
+    "arafahEve": {
+      "title": "Mañana es el Día de Arafah",
+      "body": "Un tiempo bendito en el que se abren las puertas de la misericordia y el perdón.\n\nSe recomienda honrar este día acogiéndolo con el ayuno prometido como expiación de los pecados del año pasado y del venidero, junto con arrepentimiento e istighfar, recitación del Corán, dhikr, caridad y reconciliación de rencores.\n\nQue vuestras súplicas sean aceptadas…"
+    },
+    "arafah": {
+      "title": "Día de Arafah",
+      "body": "Hoy es el Día de Arafah.\n\nSe recomienda volverse a vuestro Señor en súplica, pedir perdón, recitar el Corán, hacer dhikr, dar caridad y reconciliar rencores para unir los corazones.\n\nQue podáis sentir la misericordia de este día bendito en vuestro corazón…"
+    },
+    "eidAdha": {
+      "title": "Eid al-Adha",
+      "body": "Eid al-Adha Mubarak.\n\nQue nuestro Señor acepte vuestras adoraciones, conceda paz a vuestros hogares, serenidad a vuestros corazones y bendición a vuestras mesas.\n\nDeseamos que paséis un Eid bendito y tranquilo con vuestros seres queridos…"
+    }
+  },
+  "fr": {
+    "regaip": {
+      "title": "Nuit de Raghaib",
+      "body": "La première nuit du vendredi de Rajab, qui ouvre la voie au Ramadan.\n\nQue cette nuit soit bénie pour vous."
+    },
+    "mirac": {
+      "title": "Nuit d'Isra et Mi'raj",
+      "body": "L’anniversaire du voyage nocturne miraculeux et de l’ascension du Prophète. Les cinq prières quotidiennes ont été rendues obligatoires cette nuit-là.\n\nQue cette nuit soit bénie pour vous."
+    },
+    "berat": {
+      "title": "Nuit de Bara'ah",
+      "body": "La nuit bénie où les décrets annuels seraient enregistrés. Une nuit de pardon et de renouveau spirituel.\n\nQue cette nuit soit bénie pour vous."
+    },
+    "ramadan": {
+      "title": "Bienvenue, Ramadan",
+      "body": "Le premier jour du Ramadan arrive, mois de la miséricorde et du pardon.\n\nRamadan Moubarak."
+    },
+    "kadir": {
+      "title": "Laylat al-Qadr",
+      "body": "La nuit meilleure que mille mois.\n\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي\n\nQue cette nuit soit bénie pour vous."
+    },
+    "eidFitr": {
+      "title": "Aïd al-Fitr",
+      "body": "Aïd Moubarak. Que vos jeûnes et vos prières soient acceptés.\n\nNous vous souhaitons un Aïd paisible avec vos proches."
+    },
+    "hijriNewYear": {
+      "title": "Nouvel An islamique",
+      "body": "Le premier jour de la nouvelle année Hijri. Un moment béni pour renouveler ses intentions et commencer par le repentir.\n\nQue la nouvelle année de l’Hégire vous apporte du bien."
+    },
+    "ashura": {
+      "title": "Jour d'Achoura",
+      "body": "L'anniversaire de la libération du prophète Moïse du pharaon. Le jeûne est la Sunna."
+    },
+    "mevlid": {
+      "title": "Mawlid al-Nabi",
+      "body": "Le jour béni de la naissance du Prophète Muhammad ﷺ. Un moment pour envoyer des bénédictions et lire sa biographie.\n\nQue cette nuit soit bénie pour vous."
+    },
+    "arafahEve": {
+      "title": "Demain, jour d'Arafat",
+      "body": "Un temps béni où s'ouvrent les portes de la miséricorde et du pardon.\n\nIl est recommandé d'honorer ce jour en l'accueillant par le jeûne promis en expiation des péchés de l'année passée et de l'année à venir, ainsi que par le repentir, l'istighfar, la récitation du Coran, le dhikr, l'aumône et la réconciliation des rancœurs.\n\nQue vos invocations soient exaucées…"
+    },
+    "arafah": {
+      "title": "Jour d'Arafat",
+      "body": "Aujourd'hui est le jour d'Arafat.\n\nIl est recommandé de vous tourner vers votre Seigneur en prière, demander pardon, lire le Coran, faire le dhikr, donner l'aumône et apaiser les rancœurs pour unir les cœurs.\n\nPuissiez-vous ressentir la miséricorde de ce jour béni dans votre cœur…"
+    },
+    "eidAdha": {
+      "title": "Aïd al-Adha",
+      "body": "Aïd al-Adha moubarak.\n\nQue notre Seigneur accepte vos adorations, accorde la paix à vos foyers, la sérénité à vos cœurs et la bénédiction à vos tables.\n\nPuissiez-vous passer une fête heureuse et paisible avec vos proches…"
+    }
+  },
+  "nl": {
+    "regaip": {
+      "title": "Nacht van Raghaib",
+      "body": "De eerste vrijdagnacht van Rajab, die de weg naar de Ramadan opent.\n\nMoge deze nacht gezegend zijn voor jullie."
+    },
+    "mirac": {
+      "title": "Nacht van Isra en Mi'raj",
+      "body": "De verjaardag van de wonderlijke nachtelijke reis en hemelvaart van de Profeet ﷺ. De vijf dagelijkse gebeden werden in deze nacht verplicht gesteld.\n\nMoge deze nacht gezegend zijn voor jullie."
+    },
+    "berat": {
+      "title": "Nacht van Bara'ah",
+      "body": "De gezegende nacht waarop de jaarlijkse decreten naar verluidt worden vastgelegd. Een nacht van vergiffenis en spirituele vernieuwing.\n\nMoge deze nacht gezegend zijn voor jullie."
+    },
+    "ramadan": {
+      "title": "Welkom, Ramadan",
+      "body": "De eerste dag van de Ramadan breekt aan, de maand van barmhartigheid en vergeving.\n\nRamadan Mubarak."
+    },
+    "kadir": {
+      "title": "Laylat al-Qadr",
+      "body": "De nacht die beter is dan duizend maanden.\n\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي\n\nMoge deze nacht gezegend zijn voor jullie."
+    },
+    "eidFitr": {
+      "title": "Suikerfeest",
+      "body": "Eid Mubarak. Mogen jullie vasten en gebeden worden aanvaard.\n\nWij wensen jullie een vredig feest met jullie dierbaren."
+    },
+    "hijriNewYear": {
+      "title": "Islamitisch Nieuwjaar",
+      "body": "De eerste dag van het nieuwe Hijri-jaar. Een gezegend moment om intenties te vernieuwen en te beginnen met berouw.\n\nMoge het nieuwe hidjra-jaar jullie goeds brengen."
+    },
+    "ashura": {
+      "title": "Dag van Ashura",
+      "body": "De verjaardag van de bevrijding van Profeet Mozes van de Farao. Vasten is Sunnah."
+    },
+    "mevlid": {
+      "title": "Mawlid al-Nabi",
+      "body": "De gezegende dag van de geboorte van de Profeet Muhammad ﷺ. Een tijd om zegeningen te sturen en zijn biografie te lezen.\n\nMoge deze nacht gezegend zijn voor jullie."
+    },
+    "arafahEve": {
+      "title": "Morgen is de Dag van Arafah",
+      "body": "Een gezegende tijd waarin de poorten van barmhartigheid en vergeving geopend worden.\n\nHet wordt aangeraden deze dag te eren door hem te begroeten met het vasten dat beloofd is als verzoening voor de zonden van het afgelopen en het komende jaar, samen met berouw, istighfar, Koranrecitatie, dhikr, liefdadigheid en het verzoenen van krenkingen.\n\nMogen jullie smeekbeden worden verhoord…"
+    },
+    "arafah": {
+      "title": "Dag van Arafah",
+      "body": "Vandaag is de Dag van Arafah.\n\nHet wordt aangeraden je tot je Heer te wenden in gebed, vergeving te vragen, de Koran te lezen, dhikr te doen, liefdadigheid te geven en krenkingen te verzoenen om harten te verenigen.\n\nMogen jullie de barmhartigheid van deze gezegende dag in jullie hart voelen…"
+    },
+    "eidAdha": {
+      "title": "Offerfeest",
+      "body": "Gesegend Offerfeest.\n\nMoge onze Heer jullie aanbiddingen aanvaarden, jullie huizen vrede, jullie harten sereniteit en jullie tafels zegen schenken.\n\nMogen jullie een gezegend en vredig feest doorbrengen met jullie dierbaren…"
+    }
+  },
+  "pt": {
+    "regaip": {
+      "title": "Noite de Raghaib",
+      "body": "A primeira noite de sexta-feira de Rajab, que abre o caminho para o Ramadã.\n\nQue esta noite seja abençoada para vocês."
+    },
+    "mirac": {
+      "title": "Noite de Isra e Mi'raj",
+      "body": "O aniversário da jornada noturna milagrosa do Profeta e sua ascensão. As cinco orações diárias foram tornadas obrigatórias nesta noite.\n\nQue esta noite seja abençoada para vocês."
+    },
+    "berat": {
+      "title": "Noite de Bara'ah",
+      "body": "A noite abençoada em que se diz que os decretos anuais são registrados. Uma noite de perdão e renovação espiritual.\n\nQue esta noite seja abençoada para vocês."
+    },
+    "ramadan": {
+      "title": "Bem-vindo, Ramadã",
+      "body": "Chega o primeiro dia do Ramadã, o mês da misericórdia e do perdão.\n\nRamadã Mubarak."
+    },
+    "kadir": {
+      "title": "Laylat al-Qadr",
+      "body": "A noite que é melhor do que mil meses.\n\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي\n\nQue esta noite seja abençoada para vocês."
+    },
+    "eidFitr": {
+      "title": "Eid al-Fitr",
+      "body": "Eid Mubarak. Que os seus jejuns e orações sejam aceitos.\n\nDesejamos um Eid de paz com os seus entes queridos."
+    },
+    "hijriNewYear": {
+      "title": "Ano Novo Islâmico",
+      "body": "O primeiro dia do novo ano Hijri. Um momento abençoado para renovar intenções e começar com arrependimento.\n\nQue o novo ano da Hégira traga o bem a vocês."
+    },
+    "ashura": {
+      "title": "Dia de Ashura",
+      "body": "O aniversário da libertação do Profeta Moisés do Faraó. Jejuar é Sunnah."
+    },
+    "mevlid": {
+      "title": "Mawlid al-Nabi",
+      "body": "O dia abençoado do nascimento do Profeta Muhammad ﷺ. Um momento para enviar bênçãos e ler sua biografia.\n\nQue esta noite seja abençoada para vocês."
+    },
+    "arafahEve": {
+      "title": "Amanhã é o Dia de Arafah",
+      "body": "Um tempo abençoado em que se abrem as portas da misericórdia e do perdão.\n\nRecomenda-se honrar este dia acolhendo-o com o jejum prometido como expiação dos pecados do ano passado e do ano vindouro, junto com arrependimento e istighfar, recitação do Alcorão, dhikr, caridade e reconciliação de desavenças.\n\nQue as vossas súplicas sejam aceites…"
+    },
+    "arafah": {
+      "title": "Dia de Arafah",
+      "body": "Hoje é o Dia de Arafah.\n\nRecomenda-se voltar-se ao vosso Senhor em súplica, pedir perdão, recitar o Alcorão, fazer dhikr, dar caridade e reconciliar desavenças para unir os corações.\n\nQue possais sentir a misericórdia deste dia abençoado no vosso coração…"
+    },
+    "eidAdha": {
+      "title": "Eid al-Adha",
+      "body": "Eid al-Adha Mubarak.\n\nQue o nosso Senhor aceite as vossas adorações, conceda paz às vossas casas, serenidade aos vossos corações e bênção às vossas mesas.\n\nDesejamos que passem um Eid abençoado e tranquilo com os vossos entes queridos…"
+    }
+  },
+  "ru": {
+    "regaip": {
+      "title": "Ночь Рагаиб",
+      "body": "Первая ночь на пятницу месяца Раджаб, открывающая путь к Рамадану.\n\nПусть эта ночь будет для вас благословенной."
+    },
+    "mirac": {
+      "title": "Ночь Исра и Мирадж",
+      "body": "Годовщина чудесного ночного путешествия и вознесения Пророка ﷺ. В эту ночь были предписаны пять ежедневных намазов.\n\nПусть эта ночь будет для вас благословенной."
+    },
+    "berat": {
+      "title": "Ночь Бараат",
+      "body": "Благословенная ночь, когда, как сообщается, записываются ежегодные указы. Ночь прощения и духовного обновления.\n\nПусть эта ночь будет для вас благословенной."
+    },
+    "ramadan": {
+      "title": "Добро пожаловать, Рамадан",
+      "body": "Наступает первый день Рамадана, месяца милости и прощения.\n\nРамадан мубарак."
+    },
+    "kadir": {
+      "title": "Ночь Кадр",
+      "body": "Ночь, которая лучше тысячи месяцев.\n\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي\n\nПусть эта ночь будет для вас благословенной."
+    },
+    "eidFitr": {
+      "title": "Ураза-байрам",
+      "body": "Ид мубарак. Пусть ваши посты и молитвы будут приняты.\n\nЖелаем вам мирного праздника с близкими."
+    },
+    "hijriNewYear": {
+      "title": "Новый год по Хиджре",
+      "body": "Первый день нового года Хиджры. Благословенный момент, чтобы обновить намерения и начать с покаяния.\n\nПусть новый год по Хиджре принесёт вам благо."
+    },
+    "ashura": {
+      "title": "День Ашура",
+      "body": "Годовщина освобождения пророка Моисея от фараона. Пост – это Сунна."
+    },
+    "mevlid": {
+      "title": "Мавлид ан-Наби",
+      "body": "Благословенный день рождения Пророка Мухаммада ﷺ. Время посылать благословения и читать его биографию.\n\nПусть эта ночь будет для вас благословенной."
+    },
+    "arafahEve": {
+      "title": "Завтра день Арафата",
+      "body": "Благословенное время, когда открываются врата милости и прощения.\n\nРекомендуется провести этот день, встретив его постом, который, как обещано, искупает грехи прошлого и грядущего года, а также покаянием, просьбой о прощении, чтением Корана, поминанием Аллаха, милостыней и примирением обид.\n\nПусть ваши мольбы будут приняты…"
+    },
+    "arafah": {
+      "title": "День Арафата",
+      "body": "Сегодня день Арафата.\n\nРекомендуется обратиться к Господу с мольбой, просить прощения, читать Коран, поминать Аллаха, давать милостыню и примирять обиды, чтобы сблизить сердца.\n\nПусть вы почувствуете милость этого благословенного дня в своём сердце…"
+    },
+    "eidAdha": {
+      "title": "Курбан-байрам",
+      "body": "Поздравляем с Курбан-байрамом.\n\nПусть Господь наш примет ваши поклонения, дарует вашим домам покой, сердцам — умиротворение, а столам — благодать.\n\nЖелаем вам провести благословенный и мирный праздник с близкими…"
+    }
+  },
+  "ku": {
+    "regaip": {
+      "title": "Şeva Reẍaîbê",
+      "body": "Şeva înê ya yekem a meha Recebê, mizgîniya Remezanê.\n\nBila ev şev li we pîroz be."
+    },
+    "mirac": {
+      "title": "Şeva Mîracê",
+      "body": "Salvabûna mucîzeyî ya Pêxember û bilindbûna wî. Di vê şevê de pênc nimêjên rojane farz bûn.\n\nBila ev şev li we pîroz be."
+    },
+    "berat": {
+      "title": "Şeva Beratê",
+      "body": "Şeva pîroz ku tê gotin qederên salane tê de tên nivîsandin. Şeva baxşandinê û nûkirina giyanî.\n\nBila ev şev li we pîroz be."
+    },
+    "ramadan": {
+      "title": "Bi xêr hatî, Remezan",
+      "body": "Roja yekem a Remezanê tê, meha rehmet û lêborînê.\n\nRemezana we pîroz be."
+    },
+    "kadir": {
+      "title": "Şeva Qedrê",
+      "body": "Şeva ku ji hezar mehî çêtir e.\n\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي\n\nBila ev şev li we pîroz be."
+    },
+    "eidFitr": {
+      "title": "Cejna Remezanê",
+      "body": "Cejna we pîroz be. Bila rojî û duayên we qebûl bin.\n\nEm ji we re bi hezkiriyên we re cejneke aram dixwazin."
+    },
+    "hijriNewYear": {
+      "title": "Sersala Hicrî",
+      "body": "Roja yekem a sala nû ya Hicrî. Dema pîroz e ku niyetan nû bikin û bi tobeyê dest pê bikin.\n\nSala we ya nû ya hicrî pîroz be."
+    },
+    "ashura": {
+      "title": "Roja Aşûrayê",
+      "body": "Salvabûna Pêxember Mûsê ji Fir'ewnê. Orûç girtin sunnet e."
+    },
+    "mevlid": {
+      "title": "Mewlîda Nebî",
+      "body": "Roja pîroz a ji dayikbûna Pêxember Muhammed ﷺ. Dema şandina selat û xwendina siretê.\n\nBila ev şev li we pîroz be."
+    },
+    "arafahEve": {
+      "title": "Sibê Rojê Arefeyê ye",
+      "body": "Demek pîroz e ku deriyên rahmet û lêborînê vedibin.\n\nTê pêşniyar kirin ku vê rojê bi rojîya ku ji bo gunehên sala borî û ya pêşerojê wek kefaret vaadekirî ye bihebandin, bi hev re tövbe û istiğfar, xwendina Qur'anê, zikir, sedeqe û rakirina dijheviyan.\n\nDuayên we qebûl bibin…"
+    },
+    "arafah": {
+      "title": "Rojê Arefeyê",
+      "body": "Îro Rojê Arefeyê ye.\n\nTê pêşniyar kirin ku ber bi Rabbê xwe ve bi dua, istiğfar, xwendina Qur'anê, zikir, sedeqe û rakirina dijheviyan bi dilan ve girêdin.\n\nRahmeta vê roja pîroz di dilê we de his bikin…"
+    },
+    "eidAdha": {
+      "title": "Cejna Qurbanê",
+      "body": "Cejna we pîroz be.\n\nRabbê me ibadetên we qebûl bike, li malên we aştî, li dilên we sekînet û li sofrên we bereket bide.\n\nBi yên we yên ji dil re cejnek xêr û aşitî bihebandin…"
+    }
+  },
+  "ckb": {
+    "regaip": {
+      "title": "شەوی ڕەغائیب",
+      "body": "یەکەم شەوی هەینی مانگی ڕەجەب، مژدەی هاتنی ڕەمەزان.\n\nئەم شەوەتان پیرۆز بێت."
+    },
+    "mirac": {
+      "title": "شەوی میعراج",
+      "body": "ساڵیادی شەوڕۆیی و بەرزبوونەوەی پێغەمبەر ﷺ. لەم شەوەدا پێنج نوێژی ڕۆژانە فەرز کرا.\n\nئەم شەوەتان پیرۆز بێت."
+    },
+    "berat": {
+      "title": "شەوی بەرات",
+      "body": "شەوێکی پیرۆزی مانگی شەعبان بۆ تەوبە و داوای لێخۆشبوون.\n\nئەم شەوەتان پیرۆز بێت."
+    },
+    "ramadan": {
+      "title": "بەخێربێیت ڕەمەزان",
+      "body": "یەکەم ڕۆژی ڕەمەزان دێت، مانگی ڕەحمەت و لێخۆشبوون.\n\nڕەمەزانتان پیرۆز بێت."
+    },
+    "kadir": {
+      "title": "شەوی قەدر",
+      "body": "شەوێک کە لە هەزار مانگ باشترە.\n\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي\n\nئەم شەوەتان پیرۆز بێت."
+    },
+    "eidFitr": {
+      "title": "جەژنی ڕەمەزان",
+      "body": "جەژنتان پیرۆز بێت. ڕۆژوو و دوعاکانتان قبووڵ بێت.\n\nجەژنێکی ئارامتان لەگەڵ خۆشەویستانتان بۆ دەخوازین."
+    },
+    "hijriNewYear": {
+      "title": "سەری ساڵی کۆچی",
+      "body": "یەکەم ڕۆژی ساڵی نوێی کۆچی. ساتێکی بەرهەمدارە بۆ نوێکردنەوەی نیەتەکان و دەستپێکردن بە تەوبە.\n\nساڵی نوێی کۆچیتان پیرۆز بێت."
+    },
+    "ashura": {
+      "title": "ڕۆژی عاشورا",
+      "body": "ساڵیادی ڕزگاربوونی موسا لە دەستی فیرعەون. ڕۆژوو سوننەتە."
+    },
+    "mevlid": {
+      "title": "مەولوودی پێغەمبەر",
+      "body": "ڕۆژی پیرۆزی لەدایکبوونی پێغەمبەر محمد ﷺ. کاتێکە بۆ سەڵاوات و خوێندنەوەی ژیاننامەکەی.\n\nئەم شەوەتان پیرۆز بێت."
+    },
+    "arafahEve": {
+      "title": "سبەی ڕۆژی عەڕەفەیە",
+      "body": "کاتێکی پیرۆزە کە دەرگاکانی ڕحمەت و لێبوردن دەکرێنەوە.\n\nپێشنیار دەکرێت ئەم ڕۆژە بە ڕۆژووەوە بەخێر بێن کە وەک کەفارەت بۆ گوناحەکانی ساڵی ڕابردوو و ساڵی داهاتوو بەڵێن دراوە، لەگەڵ تۆبە و ئیستیغفار، خوێندنەوەی قورئان، ذِکر، صدقە و چارەسەرکردنی کینەکان.\n\nدعاکانتان قبوڵ بێت…"
+    },
+    "arafah": {
+      "title": "ڕۆژی عەڕەفە",
+      "body": "ئەمڕۆ ڕۆژی عەڕەفەیە.\n\nپێشنیار دەکرێت بەرەو پەروەردگارتان بگەڕێن بە دعا، ئیستیغفار، خوێندنەوەی قورئان، ذِکر، صدقە و چارەسەرکردنی کینەکان بۆ یەکگرتنی دڵەکان.\n\nڕحمەتی ئەم ڕۆژە پیرۆزە لە دڵەکانتان هەست پێ بکەن…"
+    },
+    "eidAdha": {
+      "title": "جەژنی قوربان",
+      "body": "جەژنی قوربان پیرۆز بێت.\n\nپەروەردگارمان عیبادەتەکانتان قبوڵ بکات، ئارامی بۆ ماڵەکانتان، سکینەت بۆ دڵەکانتان و بەرەکەت بۆ مێزەکانتان بدات.\n\nلەگەڵ خۆشەویستەکانتان جەژنێکی پیرۆز و ئارام بەسەر ببەن…"
+    }
+  },
+  "id": {
+    "regaip": {
+      "title": "Malam Raghaib",
+      "body": "Malam Jumat pertama bulan Rajab, pembuka jalan menuju Ramadan.\n\nSemoga malam ini penuh berkah bagi Anda."
+    },
+    "mirac": {
+      "title": "Malam Isra Mi'raj",
+      "body": "Peringatan perjalanan malam dan kenaikan Nabi Muhammad SAW yang ajaib. Sholat lima waktu diwajibkan pada malam ini.\n\nSemoga malam ini penuh berkah bagi Anda."
+    },
+    "berat": {
+      "title": "Malam Nisfu Sya'ban",
+      "body": "Malam yang diberkahi di bulan Sya'ban. Saat yang baik untuk bertobat, berdoa, dan memohon ampunan.\n\nSemoga malam ini penuh berkah bagi Anda."
+    },
+    "ramadan": {
+      "title": "Marhaban ya Ramadan",
+      "body": "Hari pertama Ramadan tiba, bulan rahmat dan ampunan.\n\nSelamat menunaikan ibadah puasa."
+    },
+    "kadir": {
+      "title": "Lailatul Qadar",
+      "body": "Malam yang lebih baik dari seribu bulan.\n\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي\n\nSemoga malam ini penuh berkah bagi Anda."
+    },
+    "eidFitr": {
+      "title": "Idul Fitri",
+      "body": "Selamat Idul Fitri. Semoga puasa dan doa Anda diterima.\n\nSemoga Anda merayakan Idul Fitri dengan damai bersama orang tercinta."
+    },
+    "hijriNewYear": {
+      "title": "Tahun Baru Hijriah",
+      "body": "Hari pertama tahun baru Hijriah. Saat yang penuh berkah untuk memperbaharui niat dan mengawalinya dengan taubat.\n\nSemoga tahun baru Hijriah membawa kebaikan bagi Anda."
+    },
+    "ashura": {
+      "title": "Hari Asyura",
+      "body": "Peringatan pembebasan Nabi Musa dari Firaun. Puasa itu Sunnah."
+    },
+    "mevlid": {
+      "title": "Maulid Nabi",
+      "body": "Hari kelahiran Nabi Muhammad ﷺ. Saatnya memperbanyak selawat dan membaca sirahnya.\n\nSemoga malam ini penuh berkah bagi Anda."
+    },
+    "arafahEve": {
+      "title": "Besok Hari Arafah",
+      "body": "Waktu yang penuh berkah ketika pintu-pintu rahmat dan ampunan terbuka.\n\nDisarankan untuk menghormati hari ini dengan menyambutnya melalui puasa yang dijanjikan sebagai kafarat dosa tahun lalu dan tahun mendatang, bersama taubat dan istighfar, tilawah Al-Qur'an, dzikir, sedekah, dan mendamaikan perselisihan.\n\nSemoga doa-doa kalian diterima…"
+    },
+    "arafah": {
+      "title": "Hari Arafah",
+      "body": "Hari ini adalah Hari Arafah.\n\nDisarankan untuk berdoa kepada Tuhan kalian, memohon ampun, membaca Al-Qur'an, berdzikir, bersedekah, dan mendamaikan perselisihan untuk menyatukan hati.\n\nSemoga kalian merasakan rahmat hari yang penuh berkah ini di hati kalian…"
+    },
+    "eidAdha": {
+      "title": "Idul Adha",
+      "body": "Selamat Idul Adha.\n\nSemoga Tuhan kita menerima ibadah kalian, memberikan ketenangan di rumah kalian, kedamaian di hati kalian, dan keberkahan di meja kalian.\n\nSemoga kalian menjalani hari raya yang penuh berkah dan damai bersama orang-orang tercinta…"
+    }
+  },
+  "hi": {
+    "regaip": {
+      "title": "शब-ए-रग़ाइब",
+      "body": "रजब की पहली जुमे की रात, जो रमज़ान की राह खोलती है।\n\nयह रात आपके लिए मुबारक हो।"
+    },
+    "mirac": {
+      "title": "शब-ए-मेराज",
+      "body": "पैग़ंबर ﷺ की इसरा और मेराज की सालगिरह। इसी रात पाँच वक़्त की नमाज़ फ़र्ज़ हुई।\n\nयह रात आपके लिए मुबारक हो।"
+    },
+    "berat": {
+      "title": "शब-ए-बरात",
+      "body": "शाबान की मुबारक रात। तौबा, दुआ और मग़फ़िरत माँगने का अच्छा वक़्त।\n\nयह रात आपके लिए मुबारक हो।"
+    },
+    "ramadan": {
+      "title": "ख़ुश आमदीद, रमज़ान",
+      "body": "रमज़ान का पहला दिन आ रहा है, रहमत और मग़फ़िरत का महीना।\n\nरमज़ान मुबारक।"
+    },
+    "kadir": {
+      "title": "शब-ए-क़द्र",
+      "body": "वह रात जो हज़ार महीनों से बेहतर है।\n\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي\n\nयह रात आपके लिए मुबारक हो।"
+    },
+    "eidFitr": {
+      "title": "ईद-उल-फ़ित्र",
+      "body": "ईद मुबारक। आपके रोज़े और दुआएँ क़बूल हों।\n\nअपनों के साथ सुकून भरी ईद की शुभकामनाएँ।"
+    },
+    "hijriNewYear": {
+      "title": "हिजरी नया साल",
+      "body": "नए हिजरी साल का पहला दिन। नीयत ताज़ा करने और तौबा के साथ शुरुआत का मुबारक वक़्त।\n\nनया हिजरी साल आपके लिए ख़ैर लाए।"
+    },
+    "ashura": {
+      "title": "यौम-ए-आशूरा",
+      "body": "हज़रत मूसा की फ़िरऔन से नजात की सालगिरह। इस दिन रोज़ा रखना सुन्नत है।"
+    },
+    "mevlid": {
+      "title": "मीलाद-उन-नबी",
+      "body": "पैग़ंबर मुहम्मद ﷺ की पैदाइश का मुबारक दिन। दुरूद भेजने और उनकी सीरत पढ़ने का वक़्त।\n\nयह रात आपके लिए मुबारक हो।"
+    },
+    "arafahEve": {
+      "title": "कल अराफात का दिन है",
+      "body": "रहमत और माफ़ी के दरवाज़े खुलने का पावन समय।\n\nइस दिन को उस रोज़े से स्वागत करने की सिफ़ारिश की जाती है जिसे पिछले और आने वाले साल के गुनाहों की कफ़ारत का वादा मिला है, साथ में तौबा और इस्तिग़फ़ार, क़ुरआन की तिलावत, ज़िक्र, सदक़ा और रंजिशें दूर करना।\n\nआपकी दुआएँ क़बूल हों…"
+    },
+    "arafah": {
+      "title": "अराफात का दिन",
+      "body": "आज अराफात का दिन है।\n\nअपने रब की ओर दुआ करने, इस्तिग़फ़ार करने, क़ुरआन पढ़ने, ज़िक्र करने, सदक़ा देने और दिलों को जोड़ने के लिए रंजिशें दूर करने की सिफ़ारिश की जाती है।\n\nइस पावन दिन की रहमत आप अपने दिल में महसूस करें…"
+    },
+    "eidAdha": {
+      "title": "ईद-उल-अज़हा",
+      "body": "ईद-उल-अज़हा मुबारक।\n\nहमारा रब आपकी इबादतें क़बूल करे, आपके घरों में सुकून, दिलों में सकीना और मेज़ों में बरकत अता करे।\n\nअपने प्रियजनों के साथ नेक और शांतिपूर्ण ईद मनाने की दुआ…"
+    }
+  },
+  "ha": {
+    "regaip": {
+      "title": "Daren Raga'ib",
+      "body": "Daren Juma’a na farko na watan Rajab, mai buɗe hanyar zuwa Ramadan.\n\nAllah Ya sanya wa wannan dare albarka a gare ku."
+    },
+    "mirac": {
+      "title": "Daren Isra'i da Mi'iraji",
+      "body": "Tunawa da tafiyar dare mai ban mamaki ta Annabi da hawansa sama. An wajabta sallah biyar a wannan dare.\n\nAllah Ya sanya wa wannan dare albarka a gare ku."
+    },
+    "berat": {
+      "title": "Daren Nisfu Sha'aban",
+      "body": "Dare mai albarka da ake cewa ana rubuta ƙaddarar shekara a cikinsa. Daren gafara da sabuntawar ruhi.\n\nAllah Ya sanya wa wannan dare albarka a gare ku."
+    },
+    "ramadan": {
+      "title": "Barka da zuwan Ramadan",
+      "body": "Ranar farko ta Ramadan ta zo, watan rahama da gafara.\n\nBarka da Ramadan."
+    },
+    "kadir": {
+      "title": "Daren Lailatul Ƙadari",
+      "body": "Dare mafi alheri fiye da wata dubu.\n\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي\n\nAllah Ya sanya wa wannan dare albarka a gare ku."
+    },
+    "eidFitr": {
+      "title": "Ƙaramar Sallah",
+      "body": "Barka da Sallah. Allah Ya karɓi azuminku da addu’o’inku.\n\nMuna yi muku fatan sallah cikin kwanciyar hankali tare da masoyanku."
+    },
+    "hijriNewYear": {
+      "title": "Sabuwar Shekarar Musulunci",
+      "body": "Rana ta farko ta sabuwar shekarar Hijira. Lokaci mai albarka na sabunta niyya da farawa da tuba.\n\nAllah Ya sa sabuwar shekarar Hijira ta zo da alheri."
+    },
+    "ashura": {
+      "title": "Ranar Ashura",
+      "body": "Tunawa da 'yantar da Annabi Musa daga Fir'auna. Azumi sunna ne."
+    },
+    "mevlid": {
+      "title": "Maulidin Annabi",
+      "body": "Rana mai albarka ta haihuwar Annabi Muhammadu ﷺ. Lokacin yin salati da karatun tarihinsa.\n\nAllah Ya sanya wa wannan dare albarka a gare ku."
+    },
+    "arafahEve": {
+      "title": "Gobe Ranar Arfa Ce",
+      "body": "Lokaci ne mai albarka da ake buɗe ƙofofin rahama da gafara.\n\nAna so a girmama wannan rana da azumin da aka yi alkawarin zai kankare zunuban shekarar da ta wuce da mai zuwa, tare da tuba da neman gafara, karatun Alkur'ani, zikiri, sadaka, da sasanta jayayya.\n\nAllah Ya karɓi addu'o'inka…"
+    },
+    "arafah": {
+      "title": "Ranar Arfa",
+      "body": "Yau Ranar Arfa ce.\n\nAna so ka juya ga Ubangijinka da addu'a, ka nemi gafara, ka karanta Alkur'ani, ka yi zikiri, ka bayar da sadaka, ka kuma sasanta jayayya domin haɗa zukata.\n\nAllah Ya sa ka ji rahamar wannan rana mai albarka a zuciyarka…"
+    },
+    "eidAdha": {
+      "title": "Babbar Sallah",
+      "body": "Allah Ya sa Babbar Sallarka ta zama mai albarka.\n\nUbangijinmu Ya karɓi ibadarka, Ya sa zaman lafiya a gidajenku, kwanciyar hankali a zukatanku, da albarka a teburinku.\n\nAllah Ya sa ka yi sallah mai albarka da kwanciyar hankali tare da masoyanka…"
+    }
+  }
+}

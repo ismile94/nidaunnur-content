@@ -1,0 +1,41 @@
+name: İçerik kontrolü
+
+on:
+  push:
+    branches: [main]
+    paths: ["content/**", "tools/check_content.py", ".github/workflows/check-content.yml"]
+  pull_request:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: content-${{ github.ref }}
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Dosyaları denetle
+        id: check
+        run: python3 tools/check_content.py
+      # Hatalı içerik yayında kalmasın: content/ önceki sağlam hâline döner.
+      # Düzenlemeniz kaybolmaz, geçmişte durur. GitHub hatayı e-postayla bildirir.
+      - name: Önceki sağlam içeriğe dön
+        if: failure() && steps.check.outcome == 'failure' && github.event_name == 'push'
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          git cat-file -e "$BEFORE^{commit}" || exit 0
+          git rm -rq --ignore-unmatch content
+          git checkout "$BEFORE" -- content
+          python3 tools/check_content.py || { echo "Önceki hâl de hatalı; dokunulmadı."; exit 0; }
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Hatalı içerik geri alındı (${GITHUB_SHA::7})"
+          git push origin HEAD:main

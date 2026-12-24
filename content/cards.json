@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "deneme-karti",
+      "test": true,
+      "from": "2026-12-01",
+      "until": "2027-12-31",
+      "countdownTo": "2027-02-08",
+      "link": "https://nidaadhan.com",
+      "text": {
+        "tr": {
+          "title": "Ramazan yaklaşıyor",
+          "body": "Bu kart uygulama güncellemesi olmadan, GitHub'daki cards.json dosyasından geldi. Yalnızca içerik önizlemesi açık telefonlarda görünür.",
+          "button": "Siteyi aç"
+        }
+      }
+    }
+  ]
+}

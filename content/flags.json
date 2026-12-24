@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "checkHours": 6,
+  "flags": {
+    "remoteCards": true,
+    "occasionGreeting": true,
+    "occasionNotifications": true,
+    "ayahOfDay": true,
+    "dua": true,
+    "hadith": true,
+    "esma": true
+  }
+}
