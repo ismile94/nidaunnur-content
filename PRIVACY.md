@@ -60,7 +60,11 @@ Depending on your choices and device permissions, the App may process:
 
 - **Notifications:** Where you enable them, the App may schedule **local notifications** on your device. Content needed for those notifications is processed on-device or prepared locally; we do not operate a generic “push notification account” for advertising in the App’s core design described here.
 
-- **Usage analytics (aggregated):** The App may use **Firebase Analytics** (Google) to collect **aggregated** usage and diagnostic signals to understand feature usage and stability. This is intended to avoid collecting unnecessary personally identifying details; however, analytics providers may receive technical identifiers typical of mobile analytics (such as device/app instance identifiers) according to their own infrastructure. If you answer the optional profile questions (age range, gender, whether you came to Islam later in life and, if so, the month and year), these answers are also sent to Firebase Analytics as properties of your app installation, without your name, email or exact location.
+- **Usage analytics (aggregated):** The App may use **Firebase Analytics** (Google) to collect **aggregated** usage and diagnostic signals to understand feature usage and stability. This is intended to avoid collecting unnecessary personally identifying details; however, analytics providers may receive technical identifiers typical of mobile analytics (such as device/app instance identifiers) according to their own infrastructure.
+
+- **Our own usage statistics:** Once a day, when you open the App, it sends a short record to our own database, hosted by **Supabase**: the app language, the country of your main city, the operating system and the app build number, with a random number created only for this purpose. We use it to see how many people use the App in each language. The number is not linked to your account, name, email or push address, and your city and location are not included. Daily records are deleted after 90 days, and the record of an installation that has not been opened for one year is deleted. After that we keep only totals, without the number.
+
+- **Profile answers in statistics:** Your age range, your gender and whether you came to Islam later in life are used in statistics only if you turn on **“Use my answers in statistics”**. It is off until you turn it on, and every feature works without it. When it is on, these answers are sent, without your name or email, to our own statistics and to Firebase Analytics. They are not sent if you are under 18 or have not given your age range. The month and year you came to Islam are not sent. When you turn it off, the answers are removed from our statistics and no longer sent to Firebase Analytics. Older versions of the App, released before this choice was added, sent these answers, including the month and year, to Firebase Analytics without it; updating the App stops this.
 
 - **Fonts and media:** The App may download **fonts** (for example via **Google Fonts** packaging used in the project) or **audio / images** from configured hosts. Remote **seasonal content** and translations may be loaded from **GitHub / CDN** endpoints pointing at **nidaunnur-content** or similar public URLs.
 
@@ -68,13 +72,14 @@ Depending on your choices and device permissions, the App may process:
 
 ### 4. Legal bases (where GDPR-style concepts apply)
 
-We rely on **performance of the service you request** (prayer times, maps, reminders), **your consent** (permissions such as location or notifications), and **legitimate interests** (security, fraud prevention, product improvement through aggregated analytics), as applicable under local law.
+We rely on **performance of the service you request** (prayer times, maps, reminders), **your consent** (permissions such as location or notifications, and the use of profile answers in statistics), and **legitimate interests** (security, fraud prevention, product improvement through aggregated analytics), as applicable under local law.
 
 ### 5. Sharing and processors
 
 We do not sell your personal information. The App may transmit data to **service providers / infrastructure** needed to operate features, including but not limited to:
 
 - **Google** (Firebase Analytics, Maps Platform, fonts or other Google-hosted assets as configured),
+- **Supabase** (optional account, cloud sync, forum and our own usage statistics),
 - **Aladhan** (or successor endpoints) for prayer-time calculations,
 - **GitHub / jsDelivr** (public content delivery),
 - **Apple** / **Google** as platform vendors for distribution, crash/diagnostic tooling they provide on-device, and their applicable store policies.
@@ -84,6 +89,7 @@ Those providers process data under their own terms and privacy policies.
 ### 6. Retention
 
 - **On-device** preferences and caches persist until you clear app data / uninstall or the App overwrites them.
+- **Our usage statistics:** daily records 90 days; an installation’s record until one year after it was last opened, or until you delete your account in the app.
 - **Server-side** retention (if any) for analytics or APIs depends on each provider’s policies.
 
 ### 7. Your choices
@@ -132,7 +138,11 @@ Nida hesabı **isteğe bağlıdır**. Namaz vakitleri, Kur’an, kıble ve diğe
 
 - **Bildirimler:** İzin verirseniz **yerel bildirimler** planlanabilir.
 
-- **Kullanım analitiği (toplulaştırılmış):** **Firebase Analytics** (Google) ile özellik kullanımı ve kararlılığa ilişkin **toplulaştırılmış** sinyaller işlenebilir; sağlayıcı altyapısına tipik teknik tanımlayıcılar gidebilir. İsteğe bağlı profil sorularını yanıtlarsanız (yaş aralığı, cinsiyet, sonradan Müslüman olup olmadığınız ve olduysanız ayı ve yılı), bu yanıtlar da adınız, e-postanız ve tam konumunuz olmadan, uygulama kurulumunuzun özelliği olarak Firebase Analytics’e gönderilir.
+- **Kullanım analitiği (toplulaştırılmış):** **Firebase Analytics** (Google) ile özellik kullanımı ve kararlılığa ilişkin **toplulaştırılmış** sinyaller işlenebilir; sağlayıcı altyapısına tipik teknik tanımlayıcılar gidebilir.
+
+- **Kendi kullanım istatistiğimiz:** Uygulamayı açtığınız gün bir kez, **Supabase** üzerinde barındırılan kendi veri tabanımıza kısa bir kayıt gönderilir: uygulama dili, ana şehrinizin ülkesi, işletim sistemi, uygulamanın derleme numarası ve yalnızca bu iş için üretilen rastgele bir numara. Bunu, uygulamayı hangi dilde kaç kişinin kullandığını görmek için kullanırız. Numara hesabınıza, adınıza, e-postanıza ya da bildirim adresinize bağlanmaz; şehriniz ve konumunuz gönderilmez. Günlük kayıtlar 90 gün sonra, bir yıl açılmayan kurulumların kaydı da bu sürenin sonunda silinir. Sonrasında yalnızca numara içermeyen toplamlar kalır.
+
+- **İstatistikte profil yanıtları:** Yaş aralığınız, cinsiyetiniz ve sonradan Müslüman olup olmadığınız istatistikte yalnızca **“Yanıtlarım istatistikte kullanılsın”** seçeneğini açarsanız kullanılır. Siz açana kadar kapalıdır ve her özellik onsuz da çalışır. Açıkken bu yanıtlar, adınız ve e-postanız olmadan, kendi istatistiğimize ve Firebase Analytics’e gönderilir. 18 yaşından küçükseniz ya da yaş aralığınızı belirtmediyseniz gönderilmez. Müslüman olduğunuz ay ve yıl gönderilmez. Kapatınca yanıtlar istatistiğimizden silinir ve Firebase Analytics’e artık gönderilmez. Bu seçenek eklenmeden önce çıkan eski sürümler bu yanıtları, ay ve yıl dahil, seçenek olmadan Firebase Analytics’e gönderiyordu; uygulamayı güncellemek bunu durdurur.
 
 - **Yazı tipleri ve medya:** **Google Fonts** vb. üzerinden indirme; **GitHub / CDN** üzerinden mevsimsel içerik ve çeviriler.
 
@@ -140,15 +150,15 @@ Nida hesabı **isteğe bağlıdır**. Namaz vakitleri, Kur’an, kıble ve diğe
 
 ### 4. Hukuki dayanaklar (ör. KVKK / GDPR kavramları)
 
-Hizmetin ifası, **açık rıza** (konum/bildirim izinleri), **meşru menfaat** (güvenlik, toplulaştırılmış analitik) gibi unsurlara dayanılabilir.
+Hizmetin ifası, **açık rıza** (konum/bildirim izinleri, profil yanıtlarının istatistikte kullanılması), **meşru menfaat** (güvenlik, toplulaştırılmış analitik) gibi unsurlara dayanılabilir.
 
 ### 5. Paylaşım ve işleyenler
 
-Kişisel verilerinizi **satmıyoruz**. Özelliklerin çalışması için **Google** (Firebase Analytics, Haritalar Platformu, barındırılan varlıklar), **Aladhan**, **GitHub / jsDelivr**, **Apple / Google** (mağaza ve platform) gibi sağlayıcılara aktarım olabilir; her birinin kendi politikası geçerlidir.
+Kişisel verilerinizi **satmıyoruz**. Özelliklerin çalışması için **Google** (Firebase Analytics, Haritalar Platformu, barındırılan varlıklar), **Supabase** (isteğe bağlı hesap, eşitleme, forum ve kendi kullanım istatistiğimiz), **Aladhan**, **GitHub / jsDelivr**, **Apple / Google** (mağaza ve platform) gibi sağlayıcılara aktarım olabilir; her birinin kendi politikası geçerlidir.
 
 ### 6. Saklama
 
-Cihaz verisi, silme / uygulamayı kaldırma veya üzerine yazma ile değişir. Sunucu tarafı saklama, ilgili sağlayıcı politikasına bağlıdır.
+Cihaz verisi, silme / uygulamayı kaldırma veya üzerine yazma ile değişir. Sunucu tarafı saklama, ilgili sağlayıcı politikasına bağlıdır. Kendi kullanım istatistiğimizde günlük kayıtlar 90 gün, kurulum kaydı son açılıştan sonra bir yıl ya da hesabı uygulamadan silene kadar saklanır.
 
 ### 7. Haklarınız
 
@@ -210,6 +220,8 @@ Sorular, erişim talepleri veya **veri silme talepleri**: **ismailaram94@gmail.c
 
 - **رسائل الدعم:** ما تكتبه في التقارير يُعالج للدعم.
 
+**إحصاءات الاستخدام الخاصة بنا:** مرة واحدة في اليوم عند فتح التطبيق يُرسَل سجل قصير إلى قاعدة بياناتنا (Supabase): لغة التطبيق، وبلد مدينتك الرئيسية، ونظام التشغيل، ورقم إصدار التطبيق، مع رقم عشوائي غير مرتبط بحسابك. لا تُرسَل مدينتك ولا موقعك. تُحذف السجلات اليومية بعد 90 يومًا، وسجل التثبيت الذي لم يُفتح منذ سنة. أما فئتك العمرية وجنسك وما إذا كنت قد اعتنقت الإسلام لاحقًا فلا تُستخدم في الإحصاءات (لدينا وفي Firebase Analytics) إلا إذا فعّلت «استخدام إجاباتي في الإحصاءات»، وهو معطّل افتراضيًا، ولا تُرسَل لمن هم دون 18 عامًا. الإصدارات القديمة التي سبقت هذا الخيار كانت ترسل هذه الإجابات إلى Firebase Analytics من دونه.
+
 ### 4. الأساس القانوني
 
 تقديم الخدمة، **الموافقة** للأذونات، والمصالح المشروعة حيث ينطبق القانون.
@@ -261,6 +273,8 @@ Uma conta Nida é **opcional**. As funções principais funcionam **sem iniciar 
 ### 3. Dados e finalidades
 
 Consoante permissões: **localização** (horários de oração, Qibla, mapas, locais próximos, fuso horário), pedidos a APIs (incl. **Aladhan**) e **Google Maps Platform**; **definições locais** no dispositivo; **notificações locais**; **Firebase Analytics** (agregado); **tipos de letra / multimédia** (ex.: Google Fonts, GitHub/CDN); mensagens de **suporte** que enviar.
+
+**Estatísticas próprias:** Uma vez por dia, ao abrir a app, é enviado um registo curto para a nossa base de dados (Supabase): idioma da app, país da sua cidade principal, sistema operativo e número da versão, com um número aleatório não ligado à sua conta. A cidade e a localização não são enviadas. Os registos diários são apagados após 90 dias e os de instalações não abertas durante um ano também. A faixa etária, o género e se abraçou o Islão mais tarde só entram nas estatísticas (nossas e do Firebase Analytics) se ativar “Usar as minhas respostas nas estatísticas”, desativado por predefinição; nunca são enviados para menores de 18 anos. As versões antigas, anteriores a esta opção, enviavam estas respostas ao Firebase Analytics sem ela.
 
 ### 4. Bases legais
 
@@ -314,6 +328,8 @@ Una cuenta Nida es **opcional**. Las funciones principales funcionan **sin inici
 
 Según permisos: **ubicación** (horarios de oración, quibla, mapas, lugares cercanos, huso horario), solicitudes a APIs (incl. **Aladhan**) y **Google Maps Platform**; **ajustes locales** en el dispositivo; **notificaciones locales**; **Firebase Analytics** (agregado); **fuentes / multimedia** (p. ej. Google Fonts, GitHub/CDN); mensajes de **soporte** que envíe.
 
+**Estadísticas propias:** Una vez al día, al abrir la app, se envía un registro breve a nuestra base de datos (Supabase): idioma de la app, país de tu ciudad principal, sistema operativo y número de versión, con un número aleatorio no vinculado a tu cuenta. No se envían la ciudad ni la ubicación. Los registros diarios se borran a los 90 días y los de instalaciones sin abrir durante un año también. Tu grupo de edad, tu sexo y si abrazaste el islam más tarde solo se usan en las estadísticas (nuestras y de Firebase Analytics) si activas «Usar mis respuestas en las estadísticas», desactivado por defecto; nunca se envían si eres menor de 18 años. Las versiones antiguas, anteriores a esta opción, enviaban estas respuestas a Firebase Analytics sin ella.
+
 ### 4. Bases legales
 
 Prestación del servicio, **consentimiento** (permisos), **intereses legítimos** (p. ej. analítica agregada), según la ley aplicable.
@@ -365,6 +381,8 @@ Ein Nida-Konto ist **optional**. Die Kernfunktionen laufen **ohne Anmeldung**. W
 ### 3. Daten und Zwecke
 
 Je nach Berechtigungen: **Standort** (Gebetszeiten, Qibla, Karten, nahe Orte, Zeitzone), Anfragen an APIs (u. a. **Aladhan**) und **Google Maps Platform**; **lokale Einstellungen** auf dem Gerät; **lokale Benachrichtigungen**; **Firebase Analytics** (aggregiert); **Schriftarten/Medien** (z. B. Google Fonts, GitHub/CDN); **Support**-Nachrichten von Ihnen.
+
+**Eigene Statistik:** Einmal am Tag, wenn Sie die App öffnen, wird ein kurzer Eintrag an unsere eigene Datenbank (Supabase) gesendet: App-Sprache, Land Ihres Hauptorts in der App, Betriebssystem und Versionsnummer, mit einer Zufallsnummer, die nicht mit Ihrem Konto verknüpft ist. Stadt und Standort werden nicht gesendet. Tageseinträge werden nach 90 Tagen gelöscht, Einträge von Installationen, die ein Jahr nicht geöffnet wurden, ebenfalls. Altersgruppe, Geschlecht und ob Sie den Islam später angenommen haben, fließen nur in Statistiken (unsere und Firebase Analytics) ein, wenn Sie „Meine Antworten für Statistiken nutzen“ einschalten; das ist standardmäßig aus. Bei Personen unter 18 Jahren werden sie nie gesendet. Ältere Versionen ohne diese Auswahl haben diese Antworten ohne sie an Firebase Analytics gesendet.
 
 ### 4. Rechtsgrundlagen
 
@@ -418,6 +436,8 @@ Een Nida-account is **optioneel**. De kernfuncties werken **zonder inloggen**. A
 
 Afhankelijk van toestemmingen: **locatie** (gebedstijden, qibla, kaarten, nabije locaties, tijdzone), verzoeken naar API’s (o.a. **Aladhan**) en **Google Maps Platform**; **lokale voorkeuren** op het apparaat; **lokale meldingen**; **Firebase Analytics** (geaggregeerd); **lettertypen/media** (bijv. Google Fonts, GitHub/CDN); door u verzonden **support**berichten.
 
+**Eigen statistieken:** Eén keer per dag, wanneer u de app opent, wordt een kort record naar onze eigen database (Supabase) gestuurd: app-taal, land van uw hoofdlocatie, besturingssysteem en versienummer, met een willekeurig nummer dat niet aan uw account is gekoppeld. Stad en locatie worden niet verstuurd. Dagrecords worden na 90 dagen verwijderd, en records van installaties die een jaar niet zijn geopend ook. Uw leeftijdsgroep, geslacht en of u later moslim bent geworden worden alleen in statistieken (van ons en Firebase Analytics) gebruikt als u “Mijn antwoorden gebruiken voor statistieken” aanzet; dit staat standaard uit. Voor personen onder 18 jaar worden ze nooit verstuurd. Oudere versies van vóór deze keuze stuurden deze antwoorden zonder die keuze naar Firebase Analytics.
+
 ### 4. Rechtsgrondslagen
 
 Dienstverlening, **toestemming** (machtigingen), **gerechtvaardigde belangen** (bijv. geaggregeerde analytics), voor zover van toepassing.
@@ -470,6 +490,8 @@ Hesabê Nida **bijarte ye**. Taybetmendiyên bingehîn **bê têketin** dixebiti
 
 Li gorî destûrên cihaz: **cih** (demên nimêjê, qîbla, nexşe, cihên nêzîk, demjimêr), daxwazên API (tevî **Aladhan**) û **Google Maps Platform**; **mêranên li ser cihazê**; **ragihartinên herêmî**; **Firebase Analytics** (komkirin); **font û medya** (mînak Google Fonts, GitHub/CDN); peyamanên **piştgiriyê** ku hûn dişînin.
 
+**Statîstîkên me bi xwe:** Rojê carekê, dema hûn sepanê vedikin, tomareke kurt ji danegeha me (Supabase) re tê şandin: zimanê sepanê, welatê bajarê we yê sereke, pergala xebitandinê û hejmara guhertoyê, bi hejmareke rasthatî ya ku bi hesabê we ve ne girêdayî ye. Bajar û cihê we nayên şandin. Tomarên rojane piştî 90 rojan tên jêbirin; tomara sazkirina ku salekê nehatiye vekirin jî tê jêbirin. Koma temenê we, zayenda we û ka hûn paşê bûne misilman, tenê heke hûn “Bersivên min di statîstîkê de werin bikaranîn” vekin di statîstîkan de (yên me û Firebase Analytics) tên bikaranîn; ew ji destpêkê ve girtî ye. Ji bo kesên di bin 18 salî de qet nayên şandin. Guhertoyên kevn ên berî vê vebijarkê ev bersiv bêyî wê ji Firebase Analytics re dişandin.
+
 ### 4. Bingehên qanûnî
 
  pêşkêşkirina xizmetê, **razîbûn** (destûr), **berjewendiyên rewa** (mînak analîtîk a komkirî), li gorî qanûnê.
@@ -521,6 +543,8 @@ Pirs an **daxwazên jêbirina daneyan**: **ismailaram94@gmail.com** an **support
 ### 3. داتا و مەبەست
 
 بەپێی مۆڵەتەکان: **شوێن** (کاتەکانی نوێژ، قیبلە، نەخشە، شوێنە نزیکەکان، ناوچەی کات)، داواکاری بۆ API (وەک **Aladhan**) و **Google Maps Platform**؛ **هەڵبژاردنەکانی ناو ئامێر**؛ **ئاگادارکردنەوەی ناوخۆیی**؛ **Firebase Analytics** (کۆکراوە); **فۆنت و میدیا** (وەک Google Fonts، GitHub/CDN); نامەکانی **پشتگیری** کە دەنێریت.
+
+**ئاماری خۆمان:** ڕۆژی جارێک، کاتێک ئەپەکە دەکەیتەوە، تۆمارێکی کورت بۆ بنکەدراوەی خۆمان (Supabase) دەنێردرێت: زمانی ئەپەکە، وڵاتی شارە سەرەکییەکەت، سیستەمی کارپێکردن و ژمارەی وەشان، لەگەڵ ژمارەیەکی هەڕەمەکی کە بە هەژمارەکەتەوە نەبەستراوە. شار و شوێنەکەت نانێردرێن. تۆمارە ڕۆژانەکان دوای ٩٠ ڕۆژ دەسڕێنەوە، هەروەها تۆماری ئەو دامەزراندنانەی ساڵێک نەکراونەتەوە. گرووپی تەمەن، ڕەگەز و ئەوەی دواتر موسڵمان بوویت یان نا تەنها کاتێک لە ئاماردا (هی خۆمان و Firebase Analytics) بەکاردێن کە «وەڵامەکانم لە ئاماردا بەکاربهێنرێن» چالاک بکەیت؛ لە سەرەتاوە ناچالاکە. بۆ کەسانی خوار ١٨ ساڵ هەرگیز نانێردرێن. وەشانە کۆنەکانی پێش ئەم هەڵبژاردنە ئەم وەڵامانەیان بەبێ ئەو بۆ Firebase Analytics دەنارد.
 
 ### 4. بنەمای یاسایی
 
