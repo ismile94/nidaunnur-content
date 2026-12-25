@@ -9,13 +9,13 @@ This document describes how the **Nida** mobile application (“**App**”) and 
 
 **Controller / contact:** Ismail Aram — **ismailaram94@gmail.com** · **support@nidaadhan.com**
 
-**Last updated:** 17 August 2026
+**Last updated:** 25 December 2026
 
 ---
 
 ## Data deletion — how to request deletion of your data
 
-**There is a data deletion process.** You may request deletion of your personal data at any time.
+**There is a data deletion process.** You may request deletion of your personal data at any time. You can also delete your account yourself in the app: [how to delete your account](https://www.nidaadhan.com/delete-account).
 
 **How to submit a request**
 
@@ -48,7 +48,7 @@ This policy applies to the Nida App (iOS, Android, and similar builds) and to **
 
 ### 2. Accounts
 
-A Nida account is **optional**. Core features (prayer times, Quran, Qibla, dhikr, reminders) work **without** signing in. If you choose to create an account (email and password), it is used for optional **cloud sync** of preferences and for the **community forum**.
+A Nida account is **optional**. Core features (prayer times, Quran, Qibla, dhikr, reminders) work **without** signing in. If you choose to create an account (email and password, or Google sign-in), it is used for optional **cloud sync** of preferences and for the **community forum**.
 
 ### 3. Categories of data and purposes
 
@@ -60,7 +60,7 @@ Depending on your choices and device permissions, the App may process:
 
 - **Notifications:** Where you enable them, the App may schedule **local notifications** on your device. Content needed for those notifications is processed on-device or prepared locally; we do not operate a generic “push notification account” for advertising in the App’s core design described here.
 
-- **Usage analytics (aggregated):** The App may use **Firebase Analytics** (Google) to collect **aggregated** usage and diagnostic signals to understand feature usage and stability. This is intended to avoid collecting unnecessary personally identifying details; however, analytics providers may receive technical identifiers typical of mobile analytics (such as device/app instance identifiers) according to their own infrastructure.
+- **Usage analytics (aggregated):** The App may use **Firebase Analytics** (Google) to collect **aggregated** usage and diagnostic signals to understand feature usage and stability. This is intended to avoid collecting unnecessary personally identifying details; however, analytics providers may receive technical identifiers typical of mobile analytics (such as device/app instance identifiers) according to their own infrastructure. If you answer the optional profile questions (age range, gender, whether you came to Islam later in life and, if so, the month and year), these answers are also sent to Firebase Analytics as properties of your app installation, without your name, email or exact location.
 
 - **Fonts and media:** The App may download **fonts** (for example via **Google Fonts** packaging used in the project) or **audio / images** from configured hosts. Remote **seasonal content** and translations may be loaded from **GitHub / CDN** endpoints pointing at **nidaunnur-content** or similar public URLs.
 
@@ -120,7 +120,7 @@ Bu metin **Nida** mobil uygulaması (“**Uygulama**”) ile bu depoda barındı
 
 ### 2. Hesaplar
 
-Nida hesabı **isteğe bağlıdır**. Namaz vakitleri, Kur’an, kıble ve diğer temel özellikler **giriş yapmadan** çalışır. Hesap oluşturursanız (e-posta ve şifre), isteğe bağlı **bulut senkronizasyonu** ve **topluluk forumu** için kullanılır.
+Nida hesabı **isteğe bağlıdır**. Namaz vakitleri, Kur’an, kıble ve diğer temel özellikler **giriş yapmadan** çalışır. Hesap oluşturursanız (e-posta ve şifre ya da Google ile), isteğe bağlı **bulut senkronizasyonu** ve **topluluk forumu** için kullanılır.
 
 ### 3. Veri türleri ve amaçlar
 
@@ -132,7 +132,7 @@ Nida hesabı **isteğe bağlıdır**. Namaz vakitleri, Kur’an, kıble ve diğe
 
 - **Bildirimler:** İzin verirseniz **yerel bildirimler** planlanabilir.
 
-- **Kullanım analitiği (toplulaştırılmış):** **Firebase Analytics** (Google) ile özellik kullanımı ve kararlılığa ilişkin **toplulaştırılmış** sinyaller işlenebilir; sağlayıcı altyapısına tipik teknik tanımlayıcılar gidebilir.
+- **Kullanım analitiği (toplulaştırılmış):** **Firebase Analytics** (Google) ile özellik kullanımı ve kararlılığa ilişkin **toplulaştırılmış** sinyaller işlenebilir; sağlayıcı altyapısına tipik teknik tanımlayıcılar gidebilir. İsteğe bağlı profil sorularını yanıtlarsanız (yaş aralığı, cinsiyet, sonradan Müslüman olup olmadığınız ve olduysanız ayı ve yılı), bu yanıtlar da adınız, e-postanız ve tam konumunuz olmadan, uygulama kurulumunuzun özelliği olarak Firebase Analytics’e gönderilir.
 
 - **Yazı tipleri ve medya:** **Google Fonts** vb. üzerinden indirme; **GitHub / CDN** üzerinden mevsimsel içerik ve çeviriler.
 
@@ -156,7 +156,7 @@ Cihaz ayarlarından izinleri kaldırabilir, destekleniyorsa manuel konum kullana
 
 ### 7.1 Veri silme (data deletion)
 
-Kişisel verilerinizin silinmesini **istediğiniz zaman** talep edebilirsiniz.
+Kişisel verilerinizin silinmesini **istediğiniz zaman** talep edebilirsiniz. Hesabınızı uygulamanın içinden kendiniz de silebilirsiniz: [hesap silme](https://www.nidaadhan.com/delete-account#tr).
 
 **Nasıl talep edilir**
 
