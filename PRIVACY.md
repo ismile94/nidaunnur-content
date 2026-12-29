@@ -48,7 +48,7 @@ This policy applies to the Nida App (iOS, Android, and similar builds) and to **
 
 ### 2. Accounts
 
-A Nida account is **optional**. Core features (prayer times, Quran, Qibla, dhikr, reminders) work **without** signing in. If you choose to create an account (email and password, or Google sign-in), it is used for optional **cloud sync** of preferences and for the **community forum**.
+A Nida account is **optional**. Core features (prayer times, Quran, Qibla, dhikr, reminders) work **without** signing in. If you choose to create an account (email and password, Google sign-in, or Sign in with Apple on iPhone), it is used for optional **cloud sync** of preferences and for the **community forum**.
 
 ### 3. Categories of data and purposes
 
@@ -126,7 +126,7 @@ Bu metin **Nida** mobil uygulaması (“**Uygulama**”) ile bu depoda barındı
 
 ### 2. Hesaplar
 
-Nida hesabı **isteğe bağlıdır**. Namaz vakitleri, Kur’an, kıble ve diğer temel özellikler **giriş yapmadan** çalışır. Hesap oluşturursanız (e-posta ve şifre ya da Google ile), isteğe bağlı **bulut senkronizasyonu** ve **topluluk forumu** için kullanılır.
+Nida hesabı **isteğe bağlıdır**. Namaz vakitleri, Kur’an, kıble ve diğer temel özellikler **giriş yapmadan** çalışır. Hesap oluşturursanız (e-posta ve şifre, Google ya da iPhone’da Apple ile), isteğe bağlı **bulut senkronizasyonu** ve **topluluk forumu** için kullanılır.
 
 ### 3. Veri türleri ve amaçlar
 
