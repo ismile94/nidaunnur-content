@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "announcements": [
+    {
+      "id": "deneme",
+      "target": "home",
+      "text": {
+        "tr": {
+          "title": "Nida deneme duyurusu",
+          "body": "Bunu görüyorsanız duyurular çalışıyor. Dokununca ana sayfa açılmalı."
+        }
+      }
+    }
+  ]
+}

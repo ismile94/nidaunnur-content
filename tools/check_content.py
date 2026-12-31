@@ -14,7 +14,8 @@ ROOT = Path(__file__).resolve().parents[1] / "content"
 LANGS = {"ar", "ckb", "de", "en", "es", "fr", "ha", "hi", "id", "ku", "nl", "pt", "ru", "tr"}
 OCCASIONS = {"regaip", "mirac", "berat", "ramadan", "kadir", "eidFitr", "arafahEve", "arafah",
              "eidAdha", "hijriNewYear", "ashura", "mevlid"}
-FLAGS = {"remoteCards", "occasionGreeting", "occasionNotifications", "ayahOfDay", "dua", "hadith", "esma"}
+FLAGS = {"remoteCards", "occasionGreeting", "occasionNotifications", "ayahOfDay", "dua", "hadith", "esma",
+         "prayerTracking", "khatmPlan", "announcements"}
 CARD_KEYS = {"id", "test", "from", "until", "occasion", "countries", "platforms", "minBuild", "position",
              "dismissible", "image", "link", "countdownTo", "text"}
 errors: list[str] = []

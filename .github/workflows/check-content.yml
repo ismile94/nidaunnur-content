@@ -3,7 +3,7 @@ name: İçerik kontrolü
 on:
   push:
     branches: [main]
-    paths: ["content/**", "tools/check_content.py", ".github/workflows/check-content.yml"]
+    paths: ["content/**", "push/**", "tools/check_content.py", ".github/workflows/check-content.yml"]
   pull_request:
 
 permissions:
@@ -39,3 +39,9 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Hatalı içerik geri alındı (${GITHUB_SHA::7})"
           git push origin HEAD:main
+      # Duyuru dosyasını kaydetmek bir şey göndermez; hata yalnızca haber verilir.
+      - name: Duyuruları denetle
+        if: always()
+        run: |
+          python3 push/announce.py check
+          python3 -m unittest discover push

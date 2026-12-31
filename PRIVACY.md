@@ -58,7 +58,7 @@ Depending on your choices and device permissions, the App may process:
 
 - **Locally stored preferences:** The App may store settings (for example language, prayer preferences, notification toggles, cached prayer times) on your device using mechanisms such as **local storage / SharedPreferences**. This data stays on the device unless a feature explicitly sends it to a server.
 
-- **Notifications:** Where you enable them, the App may schedule **local notifications** on your device. Content needed for those notifications is processed on-device or prepared locally; we do not operate a generic “push notification account” for advertising in the App’s core design described here.
+- **Notifications:** Where you enable them, the App may schedule **local notifications** on your device. Content needed for those notifications is processed on-device or prepared locally; we do not operate a generic “push notification account” for advertising in the App’s core design described here. Newer versions can also receive occasional **announcements** from us (for example about the App or prayer times). For this the App subscribes your device to a channel for your app language in **Firebase Cloud Messaging** (Google), which uses an identifier of the app installation. No account is needed, we do not keep a list of devices for it, and you can turn it off in the App under Settings → “Announcements from Nida”.
 
 - **Usage analytics (aggregated):** The App may use **Firebase Analytics** (Google) to collect **aggregated** usage and diagnostic signals to understand feature usage and stability. This is intended to avoid collecting unnecessary personally identifying details; however, analytics providers may receive technical identifiers typical of mobile analytics (such as device/app instance identifiers) according to their own infrastructure.
 
@@ -136,7 +136,7 @@ Nida hesabı **isteğe bağlıdır**. Namaz vakitleri, Kur’an, kıble ve diğe
 
 - **Yerel tercihler:** Dil, bildirim tercihleri, önbelleğe alınmış vakitler gibi veriler **cihazda** (ör. **SharedPreferences**) saklanabilir.
 
-- **Bildirimler:** İzin verirseniz **yerel bildirimler** planlanabilir.
+- **Bildirimler:** İzin verirseniz **yerel bildirimler** planlanabilir. Yeni sürümler bizden seyrek **duyurular** da alabilir (ör. uygulama ya da vakitler hakkında). Bunun için uygulama, telefonunuzu **Firebase Cloud Messaging**’de (Google) uygulama dilinizin kanalına abone eder; Google bunun için kurulumun bir numarasını kullanır. Hesap gerekmez, biz bunun için cihaz listesi tutmayız. Ayarlar → “Nida’dan duyurular”dan kapatabilirsiniz.
 
 - **Kullanım analitiği (toplulaştırılmış):** **Firebase Analytics** (Google) ile özellik kullanımı ve kararlılığa ilişkin **toplulaştırılmış** sinyaller işlenebilir; sağlayıcı altyapısına tipik teknik tanımlayıcılar gidebilir.
 

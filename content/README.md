@@ -67,6 +67,10 @@ Yani bir düzeltme genelde birkaç saat içinde, en geç ~6 saatte kullanıcıla
    açılışta yeni içeriğe bakar.
 3. Beğenince `"test": true` satırını silin.
 
+## Herkese anlık bildirim
+
+Kart yerine telefona bildirim göndermek için: [push/README.md](../push/README.md).
+
 ## Takvim düzeltme (`calendar.json`)
 
 Yalnızca hesaptan farklı ilan edilen ay yazılır; `default` herkes içindir:
